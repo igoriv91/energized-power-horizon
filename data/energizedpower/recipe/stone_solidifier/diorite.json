@@ -1,0 +1,8 @@
+{
+  "type": "energizedpower:stone_solidifier",
+  "lavaAmount": 50,
+  "result": {
+    "id": "minecraft:diorite"
+  },
+  "waterAmount": 1000
+}

@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "energizedpower:advanced_battery_box",
+    "minecraft:minecart"
+  ],
+  "result": {
+    "id": "energizedpower:advanced_battery_box_minecart"
+  }
+}

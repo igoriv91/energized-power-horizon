@@ -1,0 +1,17 @@
+{
+  "type": "energizedpower:pulverizer",
+  "ingredient": "#c:raw_materials/iron",
+  "result": {
+    "percentages": [
+      1.0,
+      0.25
+    ],
+    "percentagesAdvanced": [
+      1.0,
+      0.5
+    ],
+    "result": {
+      "id": "energizedpower:iron_dust"
+    }
+  }
+}

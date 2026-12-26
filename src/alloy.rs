@@ -1,17 +1,18 @@
 //! The alloy furnace: up to three ingredients and furnace fuel, no energy.
 use mod_api::{
     BlockEntityPart, BlockEntityTickEvent, BlockEntityTickReply, BlockEntityTicksEvent, BlockPart,
-    CanPlaceItemEvent, ClientHost, Host, Ingredient, ItemStack, MenuPart, MenuSlotRulesEvent,
-    ModContainer, Registrar, Screen, ScreenDrawEvent, ScreenEvent, ScreenTooltipEvent, ServerHost,
+    CanPlaceItemEvent, ClientHost, Host, Ingredient, ItemStack, MenuButtonEvent, MenuPart,
+    MenuSlotRulesEvent, ModContainer, Registrar, Screen, ScreenClickEvent, ScreenDrawEvent,
+    ScreenEvent, ScreenTooltipEvent, ServerHost,
 };
 
 use crate::accept::{self, What};
 use crate::nbt::{int, set};
-use crate::recipes::{self, Alloy, Side, book};
-use crate::{generator, gui, later, rules, storage};
+use crate::recipes::{Side, Take, book};
+use crate::{fill, generator, gui, later, panel, rules, storage};
 
 pub const NAME: &str = "alloy_furnace";
-const INPUTS: usize = 3;
+pub const INPUTS: usize = 3;
 const FUEL: usize = 3;
 const OUT: usize = 4;
 /// Of the original's second result, which no recipe has yet.
@@ -54,15 +55,9 @@ pub fn register(r: &mut dyn Registrar) {
     r.block_container(&block, container);
 }
 
-pub fn is_ingredient(host: &dyn Host, side: Side, stack: &ItemStack) -> bool {
-    let book = book(host, side);
-    let mut needs = book.alloys.iter().flat_map(|alloy| &alloy.needs);
-    needs.any(|(need, _)| need.test(host, stack))
-}
-
 fn slot_takes(slot: usize) -> Option<What> {
     match slot {
-        0..INPUTS => Some(What::Alloy),
+        0..INPUTS => Some(What::Input(NAME, slot)),
         FUEL => Some(What::Fuel),
         _ => None,
     }
@@ -81,30 +76,25 @@ impl MenuPart for Slots {
     }
 }
 
-/// How many each input slot gives for `alloy`, when they hold just what it asks for.
+/// How many each input slot gives for a recipe, when they hold just what it asks for.
 fn cost(
-    alloy: &Alloy,
+    takes: &[Take],
     items: &[Option<ItemStack>],
     test: &dyn Fn(&Ingredient, &ItemStack) -> bool,
 ) -> Option<[u32; INPUTS]> {
     let there: Vec<usize> = (0..INPUTS).filter(|&slot| items[slot].is_some()).collect();
     let fits = |thing: usize, need: usize| {
-        let (need, count) = &alloy.needs[need];
+        let Take { need, count, .. } = &takes[need];
         items[there[thing]]
             .as_ref()
             .is_some_and(|stack| stack.count() >= *count && test(need, stack))
     };
-    let pairs = rules::pairs(there.len(), alloy.needs.len(), &fits)?;
+    let pairs = rules::pairs(there.len(), takes.len(), &fits)?;
     let mut cost = [0; INPUTS];
     for (slot, need) in there.into_iter().zip(pairs) {
-        cost[slot] = alloy.needs[need].1;
+        cost[slot] = takes[need].count;
     }
     Some(cost)
-}
-
-fn has_room(host: &dyn Host, slot: Option<&ItemStack>, made: &ItemStack) -> bool {
-    let most = host.max_stack_size(made.item()).unwrap_or(64);
-    slot.is_none_or(|there| there.is_stackable_with(made) && there.count() + made.count() <= most)
 }
 
 struct Furnace;
@@ -136,17 +126,18 @@ impl BlockEntityPart for Furnace {
         burns = (burns - 1).max(0);
         let book = book(host, Side::Server);
         let found = if items[..INPUTS].iter().any(Option::is_some) {
-            let mut alloys = book.alloys.iter();
+            let mut alloys = book.of(NAME).iter();
             alloys.find_map(|alloy| {
                 Some((
                     alloy,
-                    cost(alloy, &items, &|need, stack| need.test(host, stack))?,
+                    cost(&alloy.takes, &items, &|need, stack| need.test(host, stack))?,
                 ))
             })
         } else {
             None
         };
-        let found = found.filter(|(alloy, _)| has_room(host, items[OUT].as_ref(), &alloy.result));
+        let found = found
+            .filter(|(alloy, _)| fill::combines(host, items[OUT].as_ref(), &alloy.made[0].stack));
         if let Some((alloy, cost)) = found {
             ticks = alloy.ticks;
             if burns == 0
@@ -168,12 +159,7 @@ impl BlockEntityPart for Furnace {
                         .take()
                         .and_then(|stack| stack.split(count).remainder);
                 }
-                match &mut items[OUT] {
-                    Some(there) => {
-                        let _ = there.grow(alloy.result.count());
-                    }
-                    none => *none = Some(alloy.result.clone()),
-                }
+                fill::put(&mut items[OUT], alloy.made[0].stack.clone());
             }
         } else {
             progress = 0;
@@ -203,70 +189,36 @@ impl BlockEntityPart for Furnace {
         let [burns, full, progress, ticks] = [0, 2, 4, 6].map(|at| rules::join(event.data, at));
         gui::flames(event.draw, origin, FLAMES, burns, full);
         gui::arrow(event.draw, origin, ARROW, progress, ticks);
+        panel::draw(host, event.draw, origin, gui::SIZE, NAME, &SLOTS);
     }
 
-    /// The arrow lists what can be made: recipe viewers don't know this furnace yet.
     fn screen_tooltip(&self, host: &dyn ClientHost, event: &mut ScreenTooltipEvent<'_>) {
-        if !gui::over(event.at, ARROW, [24.0, 17.0]) {
-            return;
-        }
-        for alloy in &book(host, Side::Client).alloys {
-            let named =
-                |count: u32, stack: &ItemStack| format!("{count}x {}", host.hover_name(stack));
-            event.lines.push(named(alloy.result.count(), &alloy.result));
-            let needs = alloy
-                .needs
-                .iter()
-                .filter_map(|(need, count)| Some(named(*count, &recipes::example(host, need)?)));
-            let needs: Vec<String> = needs.collect();
-            event.lines.push(format!("§7  {}", needs.join(" + ")));
-        }
+        event
+            .lines
+            .extend(panel::tooltip(host, gui::SIZE, NAME, event.at));
+    }
+
+    fn screen_click(&self, host: &dyn ClientHost, event: &mut ScreenClickEvent<'_>) -> Option<i32> {
+        panel::click(host, gui::SIZE, NAME, event.at, event.right)
+    }
+
+    fn menu_button(&self, host: &mut dyn ServerHost, event: &mut MenuButtonEvent<'_>) {
+        panel::lay_out(host, event, NAME, INPUTS, 64);
     }
 }
 
 #[cfg(test)]
 mod tests {
-    use mod_api::prelude::*;
-    use mod_api::testing::FakeHost;
-    use mod_api::{Identifier, Tag};
-
     use super::*;
-
-    fn host() -> FakeHost {
-        let mut host = FakeHost::new();
-        let ids = [
-            "minecraft:iron_ingot",
-            "minecraft:coal",
-            "minecraft:charcoal",
-        ];
-        for id in ids {
-            host.registries
-                .item_component(id, "minecraft:max_stack_size", Tag::Int(64));
-        }
-        host.registries
-            .resolve_items(ids.map(|id| Identifier::parse(id).unwrap()))
-            .unwrap();
-        host
-    }
-
-    fn some(host: &FakeHost, id: &str, count: u32) -> Option<ItemStack> {
-        let id = Identifier::parse(&format!("minecraft:{id}")).unwrap();
-        let mut stack = ItemStack::of(host.item_key(&id).unwrap());
-        stack.set_count(count).unwrap();
-        Some(stack)
-    }
+    use crate::fill::tests::{host, some, take};
 
     #[test]
     fn steel_takes_its_items_from_any_slot() {
         let host = host();
-        let of =
-            |ids: &[&str]| Ingredient::of(ids.iter().map(|id| format!("minecraft:{id}")).collect());
-        let steel = Alloy {
-            id: "test:steel".into(),
-            needs: vec![(of(&["iron_ingot"]), 1), (of(&["coal", "charcoal"]), 3)],
-            ticks: 350,
-            result: some(&host, "iron_ingot", 1).unwrap(),
-        };
+        let steel = [
+            take(0, &["iron_ingot"], 1),
+            take(1, &["coal", "charcoal"], 3),
+        ];
         let [iron, coal] = [some(&host, "iron_ingot", 5), some(&host, "charcoal", 3)];
         let cost = |items: [&Option<ItemStack>; 3]| {
             let test =
@@ -279,23 +231,5 @@ mod tests {
         assert_eq!(cost([&iron, &some(&host, "coal", 2), &None]), None);
         assert_eq!(cost([&iron, &None, &None]), None);
         assert_eq!(cost([&iron, &coal, &coal]), None);
-    }
-
-    #[test]
-    fn a_full_result_slot_stops_it() {
-        let host = host();
-        let made = some(&host, "iron_ingot", 1).unwrap();
-        assert!(has_room(&host, None, &made));
-        assert!(has_room(
-            &host,
-            some(&host, "iron_ingot", 63).as_ref(),
-            &made
-        ));
-        assert!(!has_room(
-            &host,
-            some(&host, "iron_ingot", 64).as_ref(),
-            &made
-        ));
-        assert!(!has_room(&host, some(&host, "coal", 1).as_ref(), &made));
     }
 }

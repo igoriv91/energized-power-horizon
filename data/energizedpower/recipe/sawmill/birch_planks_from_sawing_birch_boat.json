@@ -1,0 +1,9 @@
+{
+  "type": "energizedpower:sawmill",
+  "ingredient": "minecraft:birch_boat",
+  "result": {
+    "count": 4,
+    "id": "minecraft:birch_planks"
+  },
+  "sawdustAmount": 3
+}

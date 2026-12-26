@@ -1,0 +1,12 @@
+{
+  "type": "energizedpower:fluid_transposer",
+  "fluid": {
+    "amount": 1000,
+    "id": "minecraft:water"
+  },
+  "ingredient": "minecraft:lime_concrete_powder",
+  "mode": "FILLING",
+  "result": {
+    "id": "minecraft:lime_concrete"
+  }
+}

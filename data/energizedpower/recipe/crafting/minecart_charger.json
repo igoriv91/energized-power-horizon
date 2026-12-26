@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "C": "#c:storage_blocks/copper",
+    "H": "energizedpower:charger",
+    "I": "#c:storage_blocks/iron",
+    "S": "#c:silicon",
+    "c": "#c:plates/copper",
+    "i": "#c:plates/iron"
+  },
+  "pattern": [
+    "cCc",
+    "SHS",
+    "iIi"
+  ],
+  "result": {
+    "id": "energizedpower:minecart_charger"
+  }
+}

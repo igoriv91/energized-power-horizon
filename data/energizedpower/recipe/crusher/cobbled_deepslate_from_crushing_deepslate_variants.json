@@ -1,0 +1,14 @@
+{
+  "type": "energizedpower:crusher",
+  "ingredient": [
+    "minecraft:deepslate_bricks",
+    "minecraft:chiseled_deepslate",
+    "minecraft:cracked_deepslate_bricks",
+    "minecraft:deepslate_tiles",
+    "minecraft:cracked_deepslate_tiles",
+    "minecraft:polished_deepslate"
+  ],
+  "result": {
+    "id": "minecraft:cobbled_deepslate"
+  }
+}

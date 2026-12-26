@@ -1,0 +1,12 @@
+{
+  "gives": {
+    "id": "energizedpower:cutter"
+  },
+  "max_uses": 2,
+  "reputation_discount": 0.02,
+  "wants": {
+    "count": 12,
+    "id": "minecraft:emerald"
+  },
+  "xp": 8
+}

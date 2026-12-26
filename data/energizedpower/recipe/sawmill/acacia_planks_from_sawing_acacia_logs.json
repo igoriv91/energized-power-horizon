@@ -1,0 +1,9 @@
+{
+  "type": "energizedpower:sawmill",
+  "ingredient": "#minecraft:acacia_logs",
+  "result": {
+    "count": 6,
+    "id": "minecraft:acacia_planks"
+  },
+  "sawdustAmount": 1
+}

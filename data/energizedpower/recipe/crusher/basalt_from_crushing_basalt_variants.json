@@ -1,0 +1,10 @@
+{
+  "type": "energizedpower:crusher",
+  "ingredient": [
+    "minecraft:smooth_basalt",
+    "minecraft:polished_basalt"
+  ],
+  "result": {
+    "id": "minecraft:basalt"
+  }
+}

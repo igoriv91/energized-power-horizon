@@ -29,11 +29,207 @@
       "required": false
     },
     {
+      "id": "energizedpower:fast_item_conveyor_belt",
+      "required": false
+    },
+    {
+      "id": "energizedpower:express_item_conveyor_belt",
+      "required": false
+    },
+    {
+      "id": "energizedpower:turbo_item_conveyor_belt",
+      "required": false
+    },
+    {
+      "id": "energizedpower:fast_item_conveyor_belt_loader",
+      "required": false
+    },
+    {
+      "id": "energizedpower:express_item_conveyor_belt_loader",
+      "required": false
+    },
+    {
+      "id": "energizedpower:turbo_item_conveyor_belt_loader",
+      "required": false
+    },
+    {
+      "id": "energizedpower:fast_item_conveyor_belt_sorter",
+      "required": false
+    },
+    {
+      "id": "energizedpower:express_item_conveyor_belt_sorter",
+      "required": false
+    },
+    {
+      "id": "energizedpower:turbo_item_conveyor_belt_sorter",
+      "required": false
+    },
+    {
+      "id": "energizedpower:fast_item_conveyor_belt_switch",
+      "required": false
+    },
+    {
+      "id": "energizedpower:express_item_conveyor_belt_switch",
+      "required": false
+    },
+    {
+      "id": "energizedpower:turbo_item_conveyor_belt_switch",
+      "required": false
+    },
+    {
+      "id": "energizedpower:fast_item_conveyor_belt_splitter",
+      "required": false
+    },
+    {
+      "id": "energizedpower:express_item_conveyor_belt_splitter",
+      "required": false
+    },
+    {
+      "id": "energizedpower:turbo_item_conveyor_belt_splitter",
+      "required": false
+    },
+    {
+      "id": "energizedpower:fast_item_conveyor_belt_merger",
+      "required": false
+    },
+    {
+      "id": "energizedpower:express_item_conveyor_belt_merger",
+      "required": false
+    },
+    {
+      "id": "energizedpower:turbo_item_conveyor_belt_merger",
+      "required": false
+    },
+    {
+      "id": "energizedpower:copper_fluid_pipe",
+      "required": false
+    },
+    {
+      "id": "energizedpower:fluid_pipe",
+      "required": false
+    },
+    {
+      "id": "energizedpower:golden_fluid_pipe",
+      "required": false
+    },
+    {
+      "id": "energizedpower:steel_fluid_pipe",
+      "required": false
+    },
+    {
+      "id": "energizedpower:pressurized_fluid_pipe",
+      "required": false
+    },
+    {
+      "id": "energizedpower:fluid_tank_small",
+      "required": false
+    },
+    {
+      "id": "energizedpower:fluid_tank_medium",
+      "required": false
+    },
+    {
+      "id": "energizedpower:fluid_tank_large",
+      "required": false
+    },
+    {
+      "id": "energizedpower:xp_storage_tiny",
+      "required": false
+    },
+    {
+      "id": "energizedpower:xp_storage_small",
+      "required": false
+    },
+    {
+      "id": "energizedpower:xp_storage_medium",
+      "required": false
+    },
+    {
+      "id": "energizedpower:xp_storage_large",
+      "required": false
+    },
+    {
+      "id": "energizedpower:xp_storage_giant",
+      "required": false
+    },
+    {
+      "id": "energizedpower:item_silo_tiny",
+      "required": false
+    },
+    {
+      "id": "energizedpower:item_silo_small",
+      "required": false
+    },
+    {
+      "id": "energizedpower:item_silo_medium",
+      "required": false
+    },
+    {
+      "id": "energizedpower:item_silo_large",
+      "required": false
+    },
+    {
+      "id": "energizedpower:item_silo_giant",
+      "required": false
+    },
+    {
+      "id": "energizedpower:auto_crafter",
+      "required": false
+    },
+    {
+      "id": "energizedpower:advanced_auto_crafter",
+      "required": false
+    },
+    {
+      "id": "energizedpower:elite_auto_crafter",
+      "required": false
+    },
+    {
       "id": "energizedpower:charger",
       "required": false
     },
     {
+      "id": "energizedpower:advanced_charger",
+      "required": false
+    },
+    {
+      "id": "energizedpower:elite_charger",
+      "required": false
+    },
+    {
       "id": "energizedpower:uncharger",
+      "required": false
+    },
+    {
+      "id": "energizedpower:advanced_uncharger",
+      "required": false
+    },
+    {
+      "id": "energizedpower:elite_uncharger",
+      "required": false
+    },
+    {
+      "id": "energizedpower:minecart_charger",
+      "required": false
+    },
+    {
+      "id": "energizedpower:advanced_minecart_charger",
+      "required": false
+    },
+    {
+      "id": "energizedpower:elite_minecart_charger",
+      "required": false
+    },
+    {
+      "id": "energizedpower:minecart_uncharger",
+      "required": false
+    },
+    {
+      "id": "energizedpower:advanced_minecart_uncharger",
+      "required": false
+    },
+    {
+      "id": "energizedpower:elite_minecart_uncharger",
       "required": false
     },
     {
@@ -69,6 +265,106 @@
       "required": false
     },
     {
+      "id": "energizedpower:heat_generator",
+      "required": false
+    },
+    {
+      "id": "energizedpower:thermal_generator",
+      "required": false
+    },
+    {
+      "id": "energizedpower:powered_furnace",
+      "required": false
+    },
+    {
+      "id": "energizedpower:advanced_powered_furnace",
+      "required": false
+    },
+    {
+      "id": "energizedpower:elite_powered_furnace",
+      "required": false
+    },
+    {
+      "id": "energizedpower:lv_transformer_1_to_n",
+      "required": false
+    },
+    {
+      "id": "energizedpower:lv_transformer_3_to_3",
+      "required": false
+    },
+    {
+      "id": "energizedpower:lv_transformer_n_to_1",
+      "required": false
+    },
+    {
+      "id": "energizedpower:transformer_1_to_n",
+      "required": false
+    },
+    {
+      "id": "energizedpower:transformer_3_to_3",
+      "required": false
+    },
+    {
+      "id": "energizedpower:transformer_n_to_1",
+      "required": false
+    },
+    {
+      "id": "energizedpower:hv_transformer_1_to_n",
+      "required": false
+    },
+    {
+      "id": "energizedpower:hv_transformer_3_to_3",
+      "required": false
+    },
+    {
+      "id": "energizedpower:hv_transformer_n_to_1",
+      "required": false
+    },
+    {
+      "id": "energizedpower:ehv_transformer_1_to_n",
+      "required": false
+    },
+    {
+      "id": "energizedpower:ehv_transformer_3_to_3",
+      "required": false
+    },
+    {
+      "id": "energizedpower:ehv_transformer_n_to_1",
+      "required": false
+    },
+    {
+      "id": "energizedpower:uhv_transformer_1_to_n",
+      "required": false
+    },
+    {
+      "id": "energizedpower:uhv_transformer_3_to_3",
+      "required": false
+    },
+    {
+      "id": "energizedpower:uhv_transformer_n_to_1",
+      "required": false
+    },
+    {
+      "id": "energizedpower:configurable_lv_transformer",
+      "required": false
+    },
+    {
+      "id": "energizedpower:configurable_mv_transformer",
+      "required": false
+    },
+    {
+      "id": "energizedpower:configurable_hv_transformer",
+      "required": false
+    },
+    {
+      "id": "energizedpower:configurable_ehv_transformer",
+      "required": false
+    },
+    {
+      "id": "energizedpower:configurable_uhv_transformer",
+      "required": false
+    },
+    {
       "id": "energizedpower:battery_box",
       "required": false
     },
@@ -77,7 +373,151 @@
       "required": false
     },
     {
+      "id": "energizedpower:elite_battery_box",
+      "required": false
+    },
+    {
+      "id": "energizedpower:crusher",
+      "required": false
+    },
+    {
+      "id": "energizedpower:advanced_crusher",
+      "required": false
+    },
+    {
+      "id": "energizedpower:pulverizer",
+      "required": false
+    },
+    {
+      "id": "energizedpower:advanced_pulverizer",
+      "required": false
+    },
+    {
+      "id": "energizedpower:sawmill",
+      "required": false
+    },
+    {
+      "id": "energizedpower:compressor",
+      "required": false
+    },
+    {
+      "id": "energizedpower:metal_press",
+      "required": false
+    },
+    {
+      "id": "energizedpower:auto_press_mold_maker",
+      "required": false
+    },
+    {
+      "id": "energizedpower:auto_stonecutter",
+      "required": false
+    },
+    {
+      "id": "energizedpower:assembling_machine",
+      "required": false
+    },
+    {
+      "id": "energizedpower:induction_smelter",
+      "required": false
+    },
+    {
+      "id": "energizedpower:plant_growth_chamber",
+      "required": false
+    },
+    {
+      "id": "energizedpower:block_placer",
+      "required": false
+    },
+    {
+      "id": "energizedpower:fluid_filler",
+      "required": false
+    },
+    {
+      "id": "energizedpower:fluid_drainer",
+      "required": false
+    },
+    {
+      "id": "energizedpower:fluid_pump",
+      "required": false
+    },
+    {
+      "id": "energizedpower:advanced_fluid_pump",
+      "required": false
+    },
+    {
+      "id": "energizedpower:drain",
+      "required": false
+    },
+    {
+      "id": "energizedpower:xp_drain",
+      "required": false
+    },
+    {
+      "id": "energizedpower:fluid_freezer",
+      "required": false
+    },
+    {
+      "id": "energizedpower:stone_liquefier",
+      "required": false
+    },
+    {
+      "id": "energizedpower:stone_solidifier",
+      "required": false
+    },
+    {
+      "id": "energizedpower:filtration_plant",
+      "required": false
+    },
+    {
+      "id": "energizedpower:fluid_transposer",
+      "required": false
+    },
+    {
+      "id": "energizedpower:lightning_generator",
+      "required": false
+    },
+    {
+      "id": "energizedpower:energizer",
+      "required": false
+    },
+    {
+      "id": "energizedpower:charging_station",
+      "required": false
+    },
+    {
+      "id": "energizedpower:crystal_growth_chamber",
+      "required": false
+    },
+    {
+      "id": "energizedpower:weather_controller",
+      "required": false
+    },
+    {
+      "id": "energizedpower:time_controller",
+      "required": false
+    },
+    {
+      "id": "energizedpower:teleporter",
+      "required": false
+    },
+    {
       "id": "energizedpower:basic_machine_frame",
+      "required": false
+    },
+    {
+      "id": "energizedpower:hardened_machine_frame",
+      "required": false
+    },
+    {
+      "id": "energizedpower:advanced_machine_frame",
+      "required": false
+    },
+    {
+      "id": "energizedpower:reinforced_advanced_machine_frame",
+      "required": false
+    },
+    {
+      "id": "energizedpower:elite_machine_frame",
       "required": false
     }
   ]

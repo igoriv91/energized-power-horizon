@@ -1,0 +1,8 @@
+{
+  "type": "energizedpower:sawmill",
+  "ingredient": "minecraft:birch_door",
+  "result": {
+    "id": "minecraft:birch_planks"
+  },
+  "sawdustAmount": 3
+}

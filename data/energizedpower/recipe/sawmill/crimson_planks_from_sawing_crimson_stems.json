@@ -1,0 +1,9 @@
+{
+  "type": "energizedpower:sawmill",
+  "ingredient": "#minecraft:crimson_stems",
+  "result": {
+    "count": 6,
+    "id": "minecraft:crimson_planks"
+  },
+  "sawdustAmount": 1
+}

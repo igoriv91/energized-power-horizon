@@ -1,0 +1,11 @@
+{
+  "type": "energizedpower:sawmill",
+  "ingredient": "minecraft:jukebox",
+  "result": {
+    "count": 8,
+    "id": "minecraft:oak_planks"
+  },
+  "secondaryResult": {
+    "id": "minecraft:diamond"
+  }
+}

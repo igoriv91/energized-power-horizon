@@ -1,0 +1,9 @@
+{
+  "type": "energizedpower:sawmill",
+  "ingredient": "minecraft:jungle_boat",
+  "result": {
+    "count": 4,
+    "id": "minecraft:jungle_planks"
+  },
+  "sawdustAmount": 3
+}

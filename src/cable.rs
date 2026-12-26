@@ -14,21 +14,24 @@ use crate::energy::beside;
 use crate::{later, rules};
 
 /// Each cable and what it carries in a tick.
-pub const CABLES: [(&str, i32); 6] = [
+pub const CABLES: [(&str, i32); 7] = [
     ("tin_cable", 128),
     ("copper_cable", 1_024),
     ("gold_cable", 16_384),
     ("energized_copper_cable", 131_072),
     ("energized_gold_cable", 524_288),
     ("energized_crystal_matrix_cable", 2_097_152),
+    // Not in the documents: "the most efficient transmission", so no limit.
+    ("superconductive_cable", i32::MAX),
 ];
-const NAMES: [&str; 6] = [
+const NAMES: [&str; 7] = [
     CABLES[0].0,
     CABLES[1].0,
     CABLES[2].0,
     CABLES[3].0,
     CABLES[4].0,
     CABLES[5].0,
+    CABLES[6].0,
 ];
 /// The most cables one network joins.
 const MOST: usize = 16_384;
@@ -50,7 +53,7 @@ pub fn register(r: &mut dyn Registrar) {
     }
 }
 
-fn name(way: Direction) -> &'static str {
+pub fn way_name(way: Direction) -> &'static str {
     match way {
         Direction::Down => "down",
         Direction::Up => "up",
@@ -134,8 +137,8 @@ impl BlockPart for Watch {
 }
 
 struct Cable {
-    cables: [(BlockKey, i32); 6],
-    boxes: [BlockKey; 3],
+    cables: [(BlockKey, i32); 7],
+    boxes: [BlockKey; 4],
 }
 
 /// A block a network moves energy from or to: how much it gives and takes this tick.
@@ -177,7 +180,7 @@ impl Cable {
                     }
                     energy
                 };
-                later::set(host, level, at, name(way), joined);
+                later::set(host, level, at, way_name(way), joined);
             }
         }
         let mut ends: Vec<_> = ends.into_iter().collect();

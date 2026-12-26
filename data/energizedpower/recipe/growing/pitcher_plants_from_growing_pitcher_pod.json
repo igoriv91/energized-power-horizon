@@ -1,0 +1,29 @@
+{
+  "type": "energizedpower:plant_growth_chamber",
+  "fluid": "minecraft:water",
+  "fluidConsumption": 0.0625,
+  "ingredient": "minecraft:pitcher_pod",
+  "results": [
+    {
+      "percentages": [
+        1.0,
+        0.33,
+        0.15
+      ],
+      "result": {
+        "id": "minecraft:pitcher_pod"
+      }
+    },
+    {
+      "percentages": [
+        1.0,
+        0.15
+      ],
+      "result": {
+        "id": "minecraft:pitcher_plant"
+      }
+    }
+  ],
+  "soilType": "#energizedpower:flowers",
+  "ticks": 4000
+}

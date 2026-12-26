@@ -1,0 +1,29 @@
+{
+  "type": "energizedpower:plant_growth_chamber",
+  "fluid": "minecraft:water",
+  "fluidConsumption": 0.0625,
+  "ingredient": "minecraft:potato",
+  "results": [
+    {
+      "percentages": [
+        1.0,
+        0.75,
+        0.25,
+        0.25
+      ],
+      "result": {
+        "id": "minecraft:potato"
+      }
+    },
+    {
+      "percentages": [
+        0.125
+      ],
+      "result": {
+        "id": "minecraft:poisonous_potato"
+      }
+    }
+  ],
+  "soilType": "#energizedpower:crops",
+  "ticks": 4000
+}

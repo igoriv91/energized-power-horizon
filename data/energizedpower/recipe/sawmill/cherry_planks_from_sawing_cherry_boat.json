@@ -1,0 +1,9 @@
+{
+  "type": "energizedpower:sawmill",
+  "ingredient": "minecraft:cherry_boat",
+  "result": {
+    "count": 4,
+    "id": "minecraft:cherry_planks"
+  },
+  "sawdustAmount": 3
+}

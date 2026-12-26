@@ -1,0 +1,38 @@
+{
+  "type": "energizedpower:pulverizer",
+  "ingredient": "#c:ores/lapis",
+  "result": {
+    "percentages": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      0.5,
+      0.5,
+      0.25,
+      0.125
+    ],
+    "percentagesAdvanced": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      0.75,
+      0.5,
+      0.5,
+      0.25,
+      0.125
+    ],
+    "result": {
+      "id": "minecraft:lapis_lazuli"
+    }
+  }
+}

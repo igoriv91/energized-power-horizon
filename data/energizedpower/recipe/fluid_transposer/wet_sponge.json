@@ -1,0 +1,12 @@
+{
+  "type": "energizedpower:fluid_transposer",
+  "fluid": {
+    "amount": 1000,
+    "id": "minecraft:water"
+  },
+  "ingredient": "minecraft:sponge",
+  "mode": "FILLING",
+  "result": {
+    "id": "minecraft:wet_sponge"
+  }
+}

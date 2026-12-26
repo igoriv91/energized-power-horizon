@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "energizedpower:sawdust_block"
+  ],
+  "result": {
+    "count": 9,
+    "id": "energizedpower:sawdust"
+  }
+}

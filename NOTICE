@@ -4,10 +4,12 @@ Original author: JDDev0
 Original project: https://github.com/JDDev0/EnergizedPower (commit 4121204)
 Original licence: MIT, reproduced in LICENSE
 
-Taken from the original: textures, block and item models, translations, recipes, tags, loot tables and ore generation,
+Taken from the original: textures, block and item models, translations, recipes, tags, loot tables, ore generation,
+advancements, trades, structures, paintings and the text of the guide book,
 changed where Horizon's formats differ (tools/import_assets.py makes the changes). Its Java code was not read or used.
 
-Textures the original made from Minecraft's (ingots, nuggets, metal blocks, tin ore, raw tin, the alloy furnace, the coal
-engine's front, the flames and arrow on screens) are not included: tools/art.py draws this port's own in their place.
+Textures the original made from Minecraft's (crafters, minecarts, book pages, the teleporter matrix, fertilizers, ingots, nuggets, metal blocks, tin ore, raw tin, dusts, rods, press molds,
+sawdust, the press mold maker, the sawmill's front, the alloy furnace, the coal engine's front, the flames and arrows on
+screens) are not included: tools/art.py draws this port's own in their place.
 
 The original author did not make this port and does not support it.

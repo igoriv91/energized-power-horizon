@@ -1,0 +1,12 @@
+{
+  "values": [
+    {
+      "id": "#c:gears/iron",
+      "required": false
+    },
+    {
+      "id": "#c:gears/steel",
+      "required": false
+    }
+  ]
+}

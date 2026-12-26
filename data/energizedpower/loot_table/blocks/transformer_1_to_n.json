@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:block",
+  "pools": [
+    {
+      "condition": {
+        "type": "minecraft:survives_explosion"
+      },
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "energizedpower:transformer_1_to_n"
+        }
+      ],
+      "rolls": 1
+    }
+  ],
+  "random_sequence": "energizedpower:blocks/transformer_1_to_n"
+}

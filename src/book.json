@@ -1,0 +1,3584 @@
+[
+  {
+    "title": "item.energizedpower.energized_power_book",
+    "pictures": [
+      "energizedpower:energized_power_book"
+    ],
+    "blocks": [],
+    "runs": [
+      {
+        "key": "book.energizedpower.front.cover.text",
+        "colour": 2105376
+      }
+    ]
+  },
+  {
+    "pictures": [],
+    "blocks": [],
+    "runs": [
+      {
+        "key": "book.energizedpower.page.welcome.title",
+        "colour": 11561472
+      },
+      {
+        "text": "\n\n",
+        "colour": 11561472
+      },
+      {
+        "key": "book.energizedpower.page.welcome.1",
+        "colour": 2105376
+      },
+      {
+        "text": "\n",
+        "colour": 2105376
+      },
+      {
+        "key": "book.energizedpower.page.welcome.2",
+        "colour": 3163336,
+        "url": "https://wiki.jddev0.com/books/energized-power/page/home"
+      },
+      {
+        "text": "\n",
+        "colour": 2105376
+      },
+      {
+        "key": "book.energizedpower.page.welcome.3",
+        "colour": 2105376
+      },
+      {
+        "text": ": ",
+        "colour": 2105376
+      },
+      {
+        "key": "book.energizedpower.page.welcome.3.link",
+        "colour": 3163336,
+        "url": "https://github.com/JDDev0/EnergizedPower/issues"
+      },
+      {
+        "text": "\n",
+        "colour": 2105376
+      },
+      {
+        "key": "book.energizedpower.page.welcome.4",
+        "colour": 2105376
+      },
+      {
+        "text": ": ",
+        "colour": 2105376
+      },
+      {
+        "key": "book.energizedpower.page.welcome.4.link",
+        "colour": 3163336,
+        "url": "https://discord.gg/sAKDNAU7yH"
+      },
+      {
+        "text": "\n",
+        "colour": 2105376
+      },
+      {
+        "key": "book.energizedpower.page.welcome.5",
+        "colour": 2105376
+      },
+      {
+        "text": ": ",
+        "colour": 2105376
+      },
+      {
+        "key": "book.energizedpower.page.welcome.5.link",
+        "colour": 3163336,
+        "url": "https://www.reddit.com/r/EnergizedPower/"
+      }
+    ]
+  },
+  {
+    "pictures": [],
+    "blocks": [],
+    "runs": [
+      {
+        "key": "book.energizedpower.page.credits.title",
+        "colour": 11561472
+      },
+      {
+        "text": "\n",
+        "colour": 11561472
+      },
+      {
+        "key": "book.energizedpower.page.credits.subtitle",
+        "colour": 1601560
+      },
+      {
+        "text": "\n",
+        "colour": 1601560
+      },
+      {
+        "text": "\n• ",
+        "colour": 2105376
+      },
+      {
+        "key": "book.energizedpower.page.credits.1",
+        "colour": 2105376
+      },
+      {
+        "text": ": ",
+        "colour": 2105376
+      },
+      {
+        "text": "flashbulbs",
+        "colour": 3163336,
+        "url": "https://github.com/flashbulbs"
+      },
+      {
+        "text": "\n• ",
+        "colour": 2105376
+      },
+      {
+        "key": "book.energizedpower.page.credits.2",
+        "colour": 2105376
+      },
+      {
+        "text": ": ",
+        "colour": 2105376
+      },
+      {
+        "text": "flashbulbs",
+        "colour": 3163336,
+        "url": "https://github.com/flashbulbs"
+      },
+      {
+        "text": "\n• ",
+        "colour": 2105376
+      },
+      {
+        "key": "book.energizedpower.page.credits.3",
+        "colour": 2105376
+      },
+      {
+        "text": ": ",
+        "colour": 2105376
+      },
+      {
+        "text": "flashbulbs",
+        "colour": 3163336,
+        "url": "https://github.com/flashbulbs"
+      },
+      {
+        "text": "\n• ",
+        "colour": 2105376
+      },
+      {
+        "key": "book.energizedpower.page.credits.4",
+        "colour": 2105376
+      },
+      {
+        "text": ": ",
+        "colour": 2105376
+      },
+      {
+        "text": "flashbulbs",
+        "colour": 3163336,
+        "url": "https://github.com/flashbulbs"
+      },
+      {
+        "text": "\n• ",
+        "colour": 2105376
+      },
+      {
+        "key": "book.energizedpower.page.credits.5",
+        "colour": 2105376
+      },
+      {
+        "text": ": ",
+        "colour": 2105376
+      },
+      {
+        "text": "HanJiang-cn",
+        "colour": 3163336,
+        "url": "https://github.com/HanJiang-cn"
+      },
+      {
+        "text": "\n• ",
+        "colour": 2105376
+      },
+      {
+        "key": "book.energizedpower.page.credits.6",
+        "colour": 2105376
+      },
+      {
+        "text": ": ",
+        "colour": 2105376
+      },
+      {
+        "text": "Roby1164",
+        "colour": 3163336,
+        "url": "https://github.com/Roby1164"
+      },
+      {
+        "text": "\n• ",
+        "colour": 2105376
+      },
+      {
+        "key": "book.energizedpower.page.credits.7",
+        "colour": 2105376
+      },
+      {
+        "text": ": ",
+        "colour": 2105376
+      },
+      {
+        "text": "Eyyup",
+        "colour": 3163336,
+        "url": "https://github.com/msb-eyyup"
+      },
+      {
+        "text": "\n• ",
+        "colour": 2105376
+      },
+      {
+        "key": "book.energizedpower.page.credits.8",
+        "colour": 2105376
+      },
+      {
+        "text": ": ",
+        "colour": 2105376
+      },
+      {
+        "text": "Imperial Officer",
+        "colour": 2105376
+      },
+      {
+        "text": ", ",
+        "colour": 2105376
+      },
+      {
+        "text": "PlayboyX312",
+        "colour": 3163336,
+        "url": "https://github.com/PlayboyX312"
+      },
+      {
+        "text": "\n• ",
+        "colour": 2105376
+      },
+      {
+        "key": "book.energizedpower.page.credits.9",
+        "colour": 2105376
+      },
+      {
+        "text": ": ",
+        "colour": 2105376
+      },
+      {
+        "text": "Lucanoria",
+        "colour": 3163336,
+        "url": "https://github.com/Lucanoria"
+      },
+      {
+        "text": "\n• ",
+        "colour": 2105376
+      },
+      {
+        "key": "book.energizedpower.page.credits.10",
+        "colour": 2105376
+      },
+      {
+        "text": ": ",
+        "colour": 2105376
+      },
+      {
+        "text": "sebbyrenewed [Discord]",
+        "colour": 2105376
+      },
+      {
+        "text": "\n• ",
+        "colour": 2105376
+      },
+      {
+        "key": "book.energizedpower.page.credits.11",
+        "colour": 2105376
+      },
+      {
+        "text": ": ",
+        "colour": 2105376
+      },
+      {
+        "text": "hamutaromaru",
+        "colour": 3163336,
+        "url": "https://github.com/hamu6251ren0725-hue"
+      },
+      {
+        "text": "\n• ",
+        "colour": 2105376
+      },
+      {
+        "key": "book.energizedpower.page.credits.12",
+        "colour": 2105376
+      },
+      {
+        "text": ": ",
+        "colour": 2105376
+      },
+      {
+        "text": "PrincessStellar",
+        "colour": 3163336,
+        "url": "https://github.com/PrincessStellar"
+      }
+    ]
+  },
+  {
+    "pictures": [],
+    "blocks": [],
+    "runs": [
+      {
+        "key": "book.energizedpower.page.table_of_contents.title",
+        "colour": 11561472
+      },
+      {
+        "text": "\n\n• ",
+        "colour": 2105376
+      },
+      {
+        "key": "book.energizedpower.page.chapter.resources.title",
+        "colour": 1601560,
+        "page": 4
+      },
+      {
+        "text": "\n\n• ",
+        "colour": 2105376
+      },
+      {
+        "key": "book.energizedpower.page.chapter.upgrades.title",
+        "colour": 1601560,
+        "page": 24
+      },
+      {
+        "text": "\n\n• ",
+        "colour": 2105376
+      },
+      {
+        "key": "book.energizedpower.page.chapter.tools.title",
+        "colour": 1601560,
+        "page": 39
+      },
+      {
+        "text": "\n\n• ",
+        "colour": 2105376
+      },
+      {
+        "key": "book.energizedpower.page.chapter.workbenches.title",
+        "colour": 1601560,
+        "page": 44
+      },
+      {
+        "text": "\n\n• ",
+        "colour": 2105376
+      },
+      {
+        "key": "book.energizedpower.page.chapter.energy_items.title",
+        "colour": 1601560,
+        "page": 47
+      },
+      {
+        "text": "\n\n• ",
+        "colour": 2105376
+      },
+      {
+        "key": "book.energizedpower.page.chapter.energy_blocks.title",
+        "colour": 1601560,
+        "page": 54
+      },
+      {
+        "text": "\n\n• ",
+        "colour": 2105376
+      },
+      {
+        "key": "book.energizedpower.page.chapter.fluid_blocks.title",
+        "colour": 1601560,
+        "page": 101
+      },
+      {
+        "text": "\n\n• ",
+        "colour": 2105376
+      },
+      {
+        "key": "book.energizedpower.page.chapter.item_transportation.title",
+        "colour": 1601560,
+        "page": 107
+      },
+      {
+        "text": "\n\n• ",
+        "colour": 2105376
+      },
+      {
+        "key": "book.energizedpower.page.chapter.fluids.title",
+        "colour": 1601560,
+        "page": 115
+      },
+      {
+        "text": "\n\n• ",
+        "colour": 2105376
+      },
+      {
+        "key": "book.energizedpower.page.chapter.machine_configuration.title",
+        "colour": 1601560,
+        "page": 118
+      },
+      {
+        "text": "\n\n• ",
+        "colour": 2105376
+      },
+      {
+        "key": "book.energizedpower.page.chapter.entities.title",
+        "colour": 1601560,
+        "page": 123
+      },
+      {
+        "text": "\n\n• ",
+        "colour": 2105376
+      },
+      {
+        "key": "book.energizedpower.page.chapter.structures.title",
+        "colour": 1601560,
+        "page": 125
+      }
+    ]
+  },
+  {
+    "pictures": [
+      "energizedpower:energized_copper_ingot"
+    ],
+    "blocks": [],
+    "runs": [
+      {
+        "key": "book.energizedpower.page.chapter.resources.1",
+        "colour": 2105376
+      },
+      {
+        "text": "\n\n",
+        "colour": 2105376
+      },
+      {
+        "key": "book.energizedpower.page.table_of_contents.title",
+        "colour": 1601560,
+        "page": 3
+      }
+    ],
+    "title": "book.energizedpower.page.chapter.resources.title"
+  },
+  {
+    "pictures": [
+      "energizedpower:cable_insulator"
+    ],
+    "blocks": [],
+    "runs": [
+      {
+        "key": "book.energizedpower.page.cable_insulator.1",
+        "colour": 2105376
+      },
+      {
+        "text": "\n\n",
+        "colour": 2105376
+      },
+      {
+        "key": "book.energizedpower.page.cable_insulator.2",
+        "colour": 2105376
+      },
+      {
+        "text": "\n",
+        "colour": 2105376
+      },
+      {
+        "key": "book.energizedpower.page.cable_insulator.3",
+        "colour": 2105376
+      }
+    ]
+  },
+  {
+    "pictures": [
+      "energizedpower:saw_blade"
+    ],
+    "blocks": [],
+    "runs": [
+      {
+        "key": "book.energizedpower.page.saw_blade",
+        "colour": 2105376
+      }
+    ]
+  },
+  {
+    "pictures": [
+      "energizedpower:silicon"
+    ],
+    "blocks": [],
+    "runs": [
+      {
+        "key": "book.energizedpower.page.silicon.1",
+        "colour": 2105376
+      },
+      {
+        "text": "\n\n",
+        "colour": 2105376
+      },
+      {
+        "key": "book.energizedpower.page.silicon.2",
+        "colour": 2105376
+      }
+    ]
+  },
+  {
+    "pictures": [
+      "energizedpower:sawdust"
+    ],
+    "blocks": [],
+    "runs": [
+      {
+        "key": "book.energizedpower.page.sawdust.1",
+        "colour": 2105376
+      },
+      {
+        "text": "\n\n",
+        "colour": 2105376
+      },
+      {
+        "key": "book.energizedpower.page.sawdust.2",
+        "colour": 2105376
+      }
+    ]
+  },
+  {
+    "pictures": [
+      "energizedpower:basic_fertilizer",
+      "energizedpower:good_fertilizer",
+      "energizedpower:advanced_fertilizer"
+    ],
+    "blocks": [],
+    "runs": [
+      {
+        "key": "book.energizedpower.page.fertilizers",
+        "colour": 2105376
+      }
+    ]
+  },
+  {
+    "pictures": [
+      "energizedpower:tin_dust",
+      "energizedpower:copper_dust",
+      "energizedpower:iron_dust",
+      "energizedpower:gold_dust"
+    ],
+    "blocks": [],
+    "runs": [
+      {
+        "key": "book.energizedpower.page.ore_dusts",
+        "colour": 2105376
+      }
+    ]
+  },
+  {
+    "pictures": [
+      "energizedpower:charcoal_dust"
+    ],
+    "blocks": [],
+    "runs": [
+      {
+        "key": "book.energizedpower.page.charcoal_dust",
+        "colour": 2105376
+      }
+    ]
+  },
+  {
+    "pictures": [
+      "energizedpower:charcoal_filter"
+    ],
+    "blocks": [],
+    "runs": [
+      {
+        "key": "book.energizedpower.page.charcoal_filter",
+        "colour": 2105376
+      }
+    ]
+  },
+  {
+    "pictures": [
+      "energizedpower:tin_plate",
+      "energizedpower:copper_plate",
+      "energizedpower:iron_plate",
+      "energizedpower:gold_plate",
+      "energizedpower:steel_plate",
+      "energizedpower:advanced_alloy_plate",
+      "energizedpower:crystallized_alloy_plate",
+      "energizedpower:energized_copper_plate",
+      "energizedpower:energized_gold_plate",
+      "energizedpower:energized_alloy_plate"
+    ],
+    "blocks": [],
+    "runs": [
+      {
+        "key": "book.energizedpower.page.plates.1",
+        "colour": 2105376
+      },
+      {
+        "text": "\n",
+        "colour": 2105376
+      },
+      {
+        "key": "book.energizedpower.page.plates.2",
+        "colour": 2105376
+      }
+    ]
+  },
+  {
+    "pictures": [
+      "energizedpower:steel_ingot",
+      "energizedpower:redstone_alloy_ingot",
+      "energizedpower:advanced_alloy_ingot",
+      "energizedpower:crystallized_alloy_ingot"
+    ],
+    "blocks": [],
+    "runs": [
+      {
+        "key": "book.energizedpower.page.alloys",
+        "colour": 2105376
+      }
+    ]
+  },
+  {
+    "pictures": [
+      "energizedpower:iron_gear",
+      "energizedpower:steel_gear",
+      "energizedpower:iron_rod",
+      "energizedpower:steel_rod",
+      "energizedpower:tin_wire",
+      "energizedpower:copper_wire",
+      "energizedpower:gold_wire",
+      "energizedpower:energized_copper_wire",
+      "energizedpower:energized_gold_wire"
+    ],
+    "blocks": [],
+    "runs": [
+      {
+        "key": "book.energizedpower.page.metal_products.1",
+        "colour": 2105376
+      },
+      {
+        "text": "\n",
+        "colour": 2105376
+      },
+      {
+        "key": "book.energizedpower.page.metal_products.2",
+        "colour": 2105376
+      }
+    ]
+  },
+  {
+    "pictures": [
+      "energizedpower:basic_circuit",
+      "energizedpower:advanced_circuit",
+      "energizedpower:processing_unit",
+      "energizedpower:quantum_processing_unit",
+      "energizedpower:teleporter_processing_unit"
+    ],
+    "blocks": [],
+    "runs": [
+      {
+        "key": "book.energizedpower.page.circuits",
+        "colour": 2105376
+      }
+    ]
+  },
+  {
+    "pictures": [
+      "energizedpower:energized_copper_ingot"
+    ],
+    "blocks": [],
+    "runs": [
+      {
+        "key": "book.energizedpower.page.energized_copper_ingot.1",
+        "colour": 2105376
+      },
+      {
+        "text": "\n",
+        "colour": 2105376
+      },
+      {
+        "key": "book.energizedpower.page.energized_copper_ingot.2",
+        "colour": 2105376
+      },
+      {
+        "text": "\n",
+        "colour": 2105376
+      },
+      {
+        "key": "book.energizedpower.page.energized_copper_ingot.3",
+        "colour": 2105376
+      },
+      {
+        "key": "book.energizedpower.page.energized_copper_ingot.4",
+        "colour": 2105376
+      }
+    ]
+  },
+  {
+    "pictures": [
+      "energizedpower:energized_gold_ingot"
+    ],
+    "blocks": [],
+    "runs": [
+      {
+        "key": "book.energizedpower.page.energized_gold_ingot",
+        "colour": 2105376
+      }
+    ]
+  },
+  {
+    "pictures": [
+      "energizedpower:energized_crystal_matrix"
+    ],
+    "blocks": [],
+    "runs": [
+      {
+        "key": "book.energizedpower.page.energized_crystal_matrix",
+        "colour": 2105376
+      }
+    ]
+  },
+  {
+    "pictures": [
+      "energizedpower:crystallized_lapis_lazuli"
+    ],
+    "blocks": [],
+    "runs": [
+      {
+        "key": "book.energizedpower.page.crystallized_lapis_lazuli",
+        "colour": 2105376
+      }
+    ]
+  },
+  {
+    "pictures": [
+      "energizedpower:energized_alloy_ingot"
+    ],
+    "blocks": [],
+    "runs": [
+      {
+        "key": "book.energizedpower.page.energized_alloy_ingot",
+        "colour": 2105376
+      }
+    ]
+  },
+  {
+    "pictures": [
+      "energizedpower:coolant_cell"
+    ],
+    "blocks": [],
+    "runs": [
+      {
+        "key": "book.energizedpower.page.coolant_cell",
+        "colour": 2105376
+      }
+    ]
+  },
+  {
+    "pictures": [
+      "energizedpower:superconductor"
+    ],
+    "blocks": [],
+    "runs": [
+      {
+        "key": "book.energizedpower.page.superconductor",
+        "colour": 2105376
+      }
+    ]
+  },
+  {
+    "pictures": [
+      "energizedpower:speed_upgrade_module_1"
+    ],
+    "blocks": [],
+    "runs": [
+      {
+        "key": "book.energizedpower.page.chapter.upgrades",
+        "colour": 2105376
+      },
+      {
+        "text": "\n\n",
+        "colour": 2105376
+      },
+      {
+        "key": "book.energizedpower.page.table_of_contents.title",
+        "colour": 1601560,
+        "page": 3
+      }
+    ],
+    "title": "book.energizedpower.page.chapter.upgrades.title"
+  },
+  {
+    "pictures": [
+      "energizedpower:speed_upgrade_module_1",
+      "energizedpower:speed_upgrade_module_2",
+      "energizedpower:speed_upgrade_module_3",
+      "energizedpower:speed_upgrade_module_4",
+      "energizedpower:speed_upgrade_module_5",
+      "energizedpower:speed_upgrade_module_6",
+      "energizedpower:speed_upgrade_module_7",
+      "energizedpower:speed_upgrade_module_8"
+    ],
+    "blocks": [],
+    "runs": [
+      {
+        "key": "book.energizedpower.page.speed_upgrades",
+        "colour": 2105376
+      }
+    ]
+  },
+  {
+    "pictures": [
+      "energizedpower:energizing_speed_upgrade_module_1",
+      "energizedpower:energizing_speed_upgrade_module_2",
+      "energizedpower:energizing_speed_upgrade_module_3",
+      "energizedpower:energizing_speed_upgrade_module_4",
+      "energizedpower:energizing_speed_upgrade_module_5",
+      "energizedpower:energizing_speed_upgrade_module_6",
+      "energizedpower:energizing_speed_upgrade_module_7",
+      "energizedpower:energizing_speed_upgrade_module_8"
+    ],
+    "blocks": [],
+    "runs": [
+      {
+        "key": "book.energizedpower.page.energizing_speed_upgrades.1",
+        "colour": 2105376
+      },
+      {
+        "text": "\n",
+        "colour": 2105376
+      },
+      {
+        "key": "book.energizedpower.page.energizing_speed_upgrades.2",
+        "colour": 2105376
+      },
+      {
+        "text": "\n",
+        "colour": 2105376
+      },
+      {
+        "key": "book.energizedpower.page.energizing_speed_upgrades.3",
+        "colour": 2105376
+      }
+    ]
+  },
+  {
+    "pictures": [
+      "energizedpower:energy_efficiency_upgrade_module_1",
+      "energizedpower:energy_efficiency_upgrade_module_2",
+      "energizedpower:energy_efficiency_upgrade_module_3",
+      "energizedpower:energy_efficiency_upgrade_module_4",
+      "energizedpower:energy_efficiency_upgrade_module_5",
+      "energizedpower:energy_efficiency_upgrade_module_6",
+      "energizedpower:energy_efficiency_upgrade_module_7",
+      "energizedpower:energy_efficiency_upgrade_module_8"
+    ],
+    "blocks": [],
+    "runs": [
+      {
+        "key": "book.energizedpower.page.energy_efficiency_upgrades",
+        "colour": 2105376
+      }
+    ]
+  },
+  {
+    "pictures": [
+      "energizedpower:energy_production_upgrade_module_1",
+      "energizedpower:energy_production_upgrade_module_2",
+      "energizedpower:energy_production_upgrade_module_3",
+      "energizedpower:energy_production_upgrade_module_4",
+      "energizedpower:energy_production_upgrade_module_5",
+      "energizedpower:energy_production_upgrade_module_6",
+      "energizedpower:energy_production_upgrade_module_7",
+      "energizedpower:energy_production_upgrade_module_8"
+    ],
+    "blocks": [],
+    "runs": [
+      {
+        "key": "book.energizedpower.page.energy_production_upgrades",
+        "colour": 2105376
+      }
+    ]
+  },
+  {
+    "pictures": [
+      "energizedpower:energy_capacity_upgrade_module_1",
+      "energizedpower:energy_capacity_upgrade_module_2",
+      "energizedpower:energy_capacity_upgrade_module_3",
+      "energizedpower:energy_capacity_upgrade_module_4",
+      "energizedpower:energy_capacity_upgrade_module_5",
+      "energizedpower:energy_capacity_upgrade_module_6",
+      "energizedpower:energy_capacity_upgrade_module_7",
+      "energizedpower:energy_capacity_upgrade_module_8"
+    ],
+    "blocks": [],
+    "runs": [
+      {
+        "key": "book.energizedpower.page.energy_capacity_upgrades",
+        "colour": 2105376
+      }
+    ]
+  },
+  {
+    "pictures": [
+      "energizedpower:duration_upgrade_module_1",
+      "energizedpower:duration_upgrade_module_2",
+      "energizedpower:duration_upgrade_module_3",
+      "energizedpower:duration_upgrade_module_4",
+      "energizedpower:duration_upgrade_module_5",
+      "energizedpower:duration_upgrade_module_6"
+    ],
+    "blocks": [],
+    "runs": [
+      {
+        "key": "book.energizedpower.page.duration_upgrades.1",
+        "colour": 2105376
+      },
+      {
+        "text": "\n",
+        "colour": 2105376
+      },
+      {
+        "key": "book.energizedpower.page.duration_upgrades.2",
+        "colour": 2105376
+      }
+    ]
+  },
+  {
+    "pictures": [
+      "energizedpower:range_upgrade_module_1",
+      "energizedpower:range_upgrade_module_2",
+      "energizedpower:range_upgrade_module_3"
+    ],
+    "blocks": [],
+    "runs": [
+      {
+        "key": "book.energizedpower.page.range_upgrades",
+        "colour": 2105376
+      }
+    ]
+  },
+  {
+    "pictures": [
+      "energizedpower:extraction_depth_upgrade_module_1",
+      "energizedpower:extraction_depth_upgrade_module_2",
+      "energizedpower:extraction_depth_upgrade_module_3",
+      "energizedpower:extraction_depth_upgrade_module_4",
+      "energizedpower:extraction_depth_upgrade_module_5",
+      "energizedpower:extraction_depth_upgrade_module_6"
+    ],
+    "blocks": [],
+    "runs": [
+      {
+        "key": "book.energizedpower.page.extraction_depth_upgrades",
+        "colour": 2105376
+      }
+    ]
+  },
+  {
+    "pictures": [
+      "energizedpower:extraction_range_upgrade_module_1",
+      "energizedpower:extraction_range_upgrade_module_2",
+      "energizedpower:extraction_range_upgrade_module_3",
+      "energizedpower:extraction_range_upgrade_module_4",
+      "energizedpower:extraction_range_upgrade_module_5",
+      "energizedpower:extraction_range_upgrade_module_6"
+    ],
+    "blocks": [],
+    "runs": [
+      {
+        "key": "book.energizedpower.page.extraction_range_upgrades",
+        "colour": 2105376
+      }
+    ]
+  },
+  {
+    "pictures": [
+      "energizedpower:blast_furnace_upgrade_module",
+      "energizedpower:smoker_upgrade_module"
+    ],
+    "blocks": [],
+    "runs": [
+      {
+        "key": "book.energizedpower.page.furnace_mode_upgrades",
+        "colour": 2105376
+      }
+    ]
+  },
+  {
+    "pictures": [
+      "energizedpower:moon_light_upgrade_module_1",
+      "energizedpower:moon_light_upgrade_module_2",
+      "energizedpower:moon_light_upgrade_module_3",
+      "energizedpower:moon_light_upgrade_module_4",
+      "energizedpower:moon_light_upgrade_module_5"
+    ],
+    "blocks": [],
+    "runs": [
+      {
+        "key": "book.energizedpower.page.moon_light_upgrades",
+        "colour": 2105376
+      }
+    ]
+  },
+  {
+    "pictures": [
+      "energizedpower:item_ejector_upgrade_module_1",
+      "energizedpower:item_ejector_upgrade_module_2",
+      "energizedpower:item_ejector_upgrade_module_3",
+      "energizedpower:item_ejector_upgrade_module_4",
+      "energizedpower:item_ejector_upgrade_module_5",
+      "energizedpower:item_ejector_upgrade_module_6",
+      "energizedpower:item_ejector_upgrade_module_7",
+      "energizedpower:item_ejector_upgrade_module_8"
+    ],
+    "blocks": [],
+    "runs": [
+      {
+        "key": "book.energizedpower.page.item_ejector_upgrades.1",
+        "colour": 2105376
+      },
+      {
+        "text": "\n",
+        "colour": 2105376
+      },
+      {
+        "key": "book.energizedpower.page.item_ejector_upgrades.2",
+        "colour": 2105376
+      }
+    ]
+  },
+  {
+    "pictures": [
+      "energizedpower:item_pulling_upgrade_module_1",
+      "energizedpower:item_pulling_upgrade_module_2",
+      "energizedpower:item_pulling_upgrade_module_3",
+      "energizedpower:item_pulling_upgrade_module_4",
+      "energizedpower:item_pulling_upgrade_module_5",
+      "energizedpower:item_pulling_upgrade_module_6",
+      "energizedpower:item_pulling_upgrade_module_7",
+      "energizedpower:item_pulling_upgrade_module_8"
+    ],
+    "blocks": [],
+    "runs": [
+      {
+        "key": "book.energizedpower.page.item_pulling_upgrades.1",
+        "colour": 2105376
+      },
+      {
+        "text": "\n",
+        "colour": 2105376
+      },
+      {
+        "key": "book.energizedpower.page.item_pulling_upgrades.2",
+        "colour": 2105376
+      }
+    ]
+  },
+  {
+    "pictures": [
+      "energizedpower:xp_extraction_upgrade_module_1",
+      "energizedpower:xp_extraction_upgrade_module_2",
+      "energizedpower:xp_extraction_upgrade_module_3",
+      "energizedpower:xp_extraction_upgrade_module_4",
+      "energizedpower:xp_extraction_upgrade_module_5",
+      "energizedpower:xp_extraction_upgrade_module_6",
+      "energizedpower:xp_extraction_upgrade_module_7",
+      "energizedpower:xp_extraction_upgrade_module_8"
+    ],
+    "blocks": [],
+    "runs": [
+      {
+        "key": "book.energizedpower.page.xp_extraction_upgrades.1",
+        "colour": 2105376
+      },
+      {
+        "text": "\n",
+        "colour": 2105376
+      },
+      {
+        "key": "book.energizedpower.page.xp_extraction_upgrades.2",
+        "colour": 2105376
+      },
+      {
+        "text": "\n",
+        "colour": 2105376
+      },
+      {
+        "key": "book.energizedpower.page.xp_extraction_upgrades.3",
+        "colour": 2105376
+      }
+    ]
+  },
+  {
+    "pictures": [
+      "energizedpower:stone_hammer"
+    ],
+    "blocks": [],
+    "runs": [
+      {
+        "key": "book.energizedpower.page.chapter.tools",
+        "colour": 2105376
+      },
+      {
+        "text": "\n\n",
+        "colour": 2105376
+      },
+      {
+        "key": "book.energizedpower.page.table_of_contents.title",
+        "colour": 1601560,
+        "page": 3
+      }
+    ],
+    "title": "book.energizedpower.page.chapter.tools.title"
+  },
+  {
+    "pictures": [
+      "energizedpower:wooden_hammer",
+      "energizedpower:stone_hammer",
+      "energizedpower:copper_hammer",
+      "energizedpower:iron_hammer",
+      "energizedpower:golden_hammer",
+      "energizedpower:diamond_hammer",
+      "energizedpower:netherite_hammer"
+    ],
+    "blocks": [],
+    "runs": [
+      {
+        "key": "book.energizedpower.page.hammers",
+        "colour": 2105376
+      }
+    ]
+  },
+  {
+    "pictures": [
+      "energizedpower:cutter"
+    ],
+    "blocks": [],
+    "runs": [
+      {
+        "key": "book.energizedpower.page.cutters.1",
+        "colour": 2105376
+      },
+      {
+        "text": "\n",
+        "colour": 2105376
+      },
+      {
+        "key": "book.energizedpower.page.cutters.2",
+        "colour": 2105376
+      }
+    ]
+  },
+  {
+    "pictures": [
+      "energizedpower:wrench"
+    ],
+    "blocks": [],
+    "runs": [
+      {
+        "key": "book.energizedpower.page.wrench",
+        "colour": 2105376
+      }
+    ]
+  },
+  {
+    "pictures": [
+      "energizedpower:machine_configurator"
+    ],
+    "blocks": [],
+    "runs": [
+      {
+        "key": "book.energizedpower.page.machine_configurator",
+        "colour": 2105376
+      }
+    ]
+  },
+  {
+    "pictures": [
+      "minecraft:crafting_table"
+    ],
+    "blocks": [
+      "minecraft:crafting_table"
+    ],
+    "runs": [
+      {
+        "key": "book.energizedpower.page.chapter.workbenches",
+        "colour": 2105376
+      },
+      {
+        "text": "\n\n",
+        "colour": 2105376
+      },
+      {
+        "key": "book.energizedpower.page.table_of_contents.title",
+        "colour": 1601560,
+        "page": 3
+      }
+    ],
+    "title": "book.energizedpower.page.chapter.workbenches.title"
+  },
+  {
+    "pictures": [
+      "energizedpower:press_mold_maker"
+    ],
+    "blocks": [
+      "energizedpower:press_mold_maker"
+    ],
+    "runs": [
+      {
+        "key": "book.energizedpower.page.press_mold_maker",
+        "colour": 2105376
+      }
+    ]
+  },
+  {
+    "pictures": [
+      "energizedpower:alloy_furnace"
+    ],
+    "blocks": [
+      "energizedpower:alloy_furnace"
+    ],
+    "runs": [
+      {
+        "key": "book.energizedpower.page.alloy_furnace.1",
+        "colour": 2105376
+      },
+      {
+        "text": "\n",
+        "colour": 2105376
+      },
+      {
+        "key": "book.energizedpower.page.alloy_furnace.2",
+        "colour": 2105376
+      },
+      {
+        "text": "\n",
+        "colour": 2105376
+      },
+      {
+        "key": "book.energizedpower.page.alloy_furnace.3",
+        "colour": 2105376
+      }
+    ]
+  },
+  {
+    "pictures": [],
+    "blocks": [],
+    "runs": [
+      {
+        "key": "book.energizedpower.page.chapter.energy_items",
+        "colour": 2105376
+      },
+      {
+        "text": "\n\n",
+        "colour": 2105376
+      },
+      {
+        "key": "book.energizedpower.page.table_of_contents.title",
+        "colour": 1601560,
+        "page": 3
+      }
+    ],
+    "title": "book.energizedpower.page.chapter.energy_items.title"
+  },
+  {
+    "pictures": [
+      "energizedpower:inventory_coal_engine"
+    ],
+    "blocks": [],
+    "runs": [
+      {
+        "key": "book.energizedpower.page.inventory_coal_engine.1",
+        "colour": 2105376
+      },
+      {
+        "text": " ",
+        "colour": 2105376
+      },
+      {
+        "key": "book.energizedpower.page.inventory_coal_engine.2",
+        "colour": 2105376
+      },
+      {
+        "text": " ",
+        "colour": 2105376
+      },
+      {
+        "key": "book.energizedpower.page.inventory_coal_engine.3",
+        "colour": 2105376
+      },
+      {
+        "key": "book.energizedpower.page.inventory_coal_engine.4",
+        "colour": 2105376
+      }
+    ]
+  },
+  {
+    "pictures": [
+      "energizedpower:inventory_charger"
+    ],
+    "blocks": [],
+    "runs": [
+      {
+        "key": "book.energizedpower.page.inventory_charger.1",
+        "colour": 2105376
+      },
+      {
+        "text": "\n",
+        "colour": 2105376
+      },
+      {
+        "key": "book.energizedpower.page.inventory_charger.2",
+        "colour": 2105376
+      }
+    ]
+  },
+  {
+    "pictures": [
+      "energizedpower:inventory_teleporter"
+    ],
+    "blocks": [],
+    "runs": [
+      {
+        "key": "book.energizedpower.page.inventory_teleporter",
+        "colour": 2105376
+      }
+    ]
+  },
+  {
+    "pictures": [
+      "energizedpower:energy_analyzer"
+    ],
+    "blocks": [],
+    "runs": [
+      {
+        "key": "book.energizedpower.page.energy_analyzer.1",
+        "colour": 2105376
+      },
+      {
+        "text": "\n\n",
+        "colour": 2105376
+      },
+      {
+        "key": "book.energizedpower.page.energy_analyzer.2",
+        "colour": 2105376
+      }
+    ]
+  },
+  {
+    "pictures": [
+      "energizedpower:fluid_analyzer"
+    ],
+    "blocks": [],
+    "runs": [
+      {
+        "key": "book.energizedpower.page.fluid_analyzer.1",
+        "colour": 2105376
+      },
+      {
+        "text": "\n\n",
+        "colour": 2105376
+      },
+      {
+        "key": "book.energizedpower.page.fluid_analyzer.2",
+        "colour": 2105376
+      }
+    ]
+  },
+  {
+    "pictures": [
+      "energizedpower:battery_1",
+      "energizedpower:battery_2",
+      "energizedpower:battery_3",
+      "energizedpower:battery_4",
+      "energizedpower:battery_5",
+      "energizedpower:battery_6",
+      "energizedpower:battery_7",
+      "energizedpower:battery_8",
+      "energizedpower:battery_9",
+      "energizedpower:battery_10"
+    ],
+    "blocks": [],
+    "runs": [
+      {
+        "key": "book.energizedpower.page.batteries.1",
+        "colour": 2105376
+      },
+      {
+        "text": "\n\n",
+        "colour": 2105376
+      },
+      {
+        "key": "book.energizedpower.page.batteries.2",
+        "colour": 2105376
+      }
+    ]
+  },
+  {
+    "pictures": [],
+    "blocks": [],
+    "runs": [
+      {
+        "key": "book.energizedpower.page.chapter.energy_blocks",
+        "colour": 2105376
+      },
+      {
+        "text": "\n\n",
+        "colour": 2105376
+      },
+      {
+        "key": "book.energizedpower.page.table_of_contents.title",
+        "colour": 1601560,
+        "page": 3
+      }
+    ],
+    "title": "book.energizedpower.page.chapter.energy_blocks.title"
+  },
+  {
+    "pictures": [],
+    "blocks": [],
+    "runs": [
+      {
+        "key": "book.energizedpower.page.energy_blocks.table_of_contents.title",
+        "colour": 11561472
+      },
+      {
+        "text": "\n\n• ",
+        "colour": 2105376
+      },
+      {
+        "key": "book.energizedpower.page.chapter.energy_blocks.general.title",
+        "colour": 1601560,
+        "page": 56
+      },
+      {
+        "text": "\n\n• ",
+        "colour": 2105376
+      },
+      {
+        "key": "book.energizedpower.page.chapter.energy_blocks.energy_transportation.title",
+        "colour": 1601560,
+        "page": 58
+      },
+      {
+        "text": "\n\n• ",
+        "colour": 2105376
+      },
+      {
+        "key": "book.energizedpower.page.chapter.energy_blocks.energy_storage.title",
+        "colour": 1601560,
+        "page": 62
+      },
+      {
+        "text": "\n\n• ",
+        "colour": 2105376
+      },
+      {
+        "key": "book.energizedpower.page.chapter.energy_blocks.energy_production.title",
+        "colour": 1601560,
+        "page": 64
+      },
+      {
+        "text": "\n\n• ",
+        "colour": 2105376
+      },
+      {
+        "key": "book.energizedpower.page.chapter.energy_blocks.energy_consumption.title",
+        "colour": 1601560,
+        "page": 71
+      }
+    ]
+  },
+  {
+    "pictures": [],
+    "blocks": [],
+    "runs": [
+      {
+        "key": "book.energizedpower.page.chapter.energy_blocks.general",
+        "colour": 2105376
+      },
+      {
+        "text": "\n\n",
+        "colour": 2105376
+      },
+      {
+        "key": "book.energizedpower.page.energy_blocks.table_of_contents.title",
+        "colour": 1601560,
+        "page": 55
+      }
+    ],
+    "title": "book.energizedpower.page.chapter.energy_blocks.general.title"
+  },
+  {
+    "pictures": [
+      "energizedpower:basic_machine_frame",
+      "energizedpower:hardened_machine_frame",
+      "energizedpower:advanced_machine_frame",
+      "energizedpower:reinforced_advanced_machine_frame",
+      "energizedpower:elite_machine_frame"
+    ],
+    "blocks": [
+      "energizedpower:basic_machine_frame",
+      "energizedpower:hardened_machine_frame",
+      "energizedpower:advanced_machine_frame",
+      "energizedpower:reinforced_advanced_machine_frame",
+      "energizedpower:elite_machine_frame"
+    ],
+    "runs": [
+      {
+        "key": "book.energizedpower.page.machine_frames.1",
+        "colour": 2105376
+      },
+      {
+        "text": "\n",
+        "colour": 2105376
+      },
+      {
+        "key": "book.energizedpower.page.machine_frames.2",
+        "colour": 2105376
+      }
+    ]
+  },
+  {
+    "pictures": [],
+    "blocks": [],
+    "runs": [
+      {
+        "key": "book.energizedpower.page.chapter.energy_blocks.energy_transportation",
+        "colour": 2105376
+      },
+      {
+        "text": "\n\n",
+        "colour": 2105376
+      },
+      {
+        "key": "book.energizedpower.page.energy_blocks.table_of_contents.title",
+        "colour": 1601560,
+        "page": 55
+      }
+    ],
+    "title": "book.energizedpower.page.chapter.energy_blocks.energy_transportation.title"
+  },
+  {
+    "pictures": [
+      "energizedpower:tin_cable",
+      "energizedpower:copper_cable",
+      "energizedpower:gold_cable",
+      "energizedpower:energized_copper_cable",
+      "energizedpower:energized_gold_cable",
+      "energizedpower:energized_crystal_matrix_cable",
+      "energizedpower:superconductive_cable"
+    ],
+    "blocks": [
+      "energizedpower:tin_cable",
+      "energizedpower:copper_cable",
+      "energizedpower:gold_cable",
+      "energizedpower:energized_copper_cable",
+      "energizedpower:energized_gold_cable",
+      "energizedpower:energized_crystal_matrix_cable",
+      "energizedpower:superconductive_cable"
+    ],
+    "runs": [
+      {
+        "key": "book.energizedpower.page.cables.1",
+        "colour": 2105376
+      },
+      {
+        "text": " ",
+        "colour": 2105376
+      },
+      {
+        "key": "book.energizedpower.page.cables.2",
+        "colour": 2105376
+      },
+      {
+        "text": " ",
+        "colour": 2105376
+      },
+      {
+        "key": "book.energizedpower.page.cables.3",
+        "colour": 2105376
+      }
+    ]
+  },
+  {
+    "pictures": [
+      "energizedpower:lv_transformer_1_to_n",
+      "energizedpower:lv_transformer_3_to_3",
+      "energizedpower:lv_transformer_n_to_1",
+      "energizedpower:configurable_lv_transformer",
+      "energizedpower:transformer_1_to_n",
+      "energizedpower:transformer_3_to_3",
+      "energizedpower:transformer_n_to_1",
+      "energizedpower:configurable_mv_transformer",
+      "energizedpower:hv_transformer_1_to_n",
+      "energizedpower:hv_transformer_3_to_3",
+      "energizedpower:hv_transformer_n_to_1",
+      "energizedpower:configurable_hv_transformer",
+      "energizedpower:ehv_transformer_1_to_n",
+      "energizedpower:ehv_transformer_3_to_3",
+      "energizedpower:ehv_transformer_n_to_1",
+      "energizedpower:configurable_ehv_transformer",
+      "energizedpower:uhv_transformer_1_to_n",
+      "energizedpower:uhv_transformer_3_to_3",
+      "energizedpower:uhv_transformer_n_to_1",
+      "energizedpower:configurable_uhv_transformer"
+    ],
+    "blocks": [
+      "energizedpower:lv_transformer_1_to_n",
+      "energizedpower:lv_transformer_3_to_3",
+      "energizedpower:lv_transformer_n_to_1",
+      "energizedpower:configurable_lv_transformer",
+      "energizedpower:transformer_1_to_n",
+      "energizedpower:transformer_3_to_3",
+      "energizedpower:transformer_n_to_1",
+      "energizedpower:configurable_mv_transformer",
+      "energizedpower:hv_transformer_1_to_n",
+      "energizedpower:hv_transformer_3_to_3",
+      "energizedpower:hv_transformer_n_to_1",
+      "energizedpower:configurable_hv_transformer",
+      "energizedpower:ehv_transformer_1_to_n",
+      "energizedpower:ehv_transformer_3_to_3",
+      "energizedpower:ehv_transformer_n_to_1",
+      "energizedpower:configurable_ehv_transformer",
+      "energizedpower:uhv_transformer_1_to_n",
+      "energizedpower:uhv_transformer_3_to_3",
+      "energizedpower:uhv_transformer_n_to_1",
+      "energizedpower:configurable_uhv_transformer"
+    ],
+    "runs": [
+      {
+        "key": "book.energizedpower.page.transformers.1",
+        "colour": 2105376
+      },
+      {
+        "text": "\n",
+        "colour": 2105376
+      },
+      {
+        "key": "book.energizedpower.page.transformers.2",
+        "colour": 2105376
+      },
+      {
+        "text": "\n",
+        "colour": 2105376
+      },
+      {
+        "key": "book.energizedpower.page.transformers.3",
+        "colour": 2105376
+      },
+      {
+        "text": "\n",
+        "colour": 2105376
+      },
+      {
+        "key": "book.energizedpower.page.transformers.4",
+        "colour": 2105376
+      },
+      {
+        "text": "\n",
+        "colour": 2105376
+      },
+      {
+        "key": "book.energizedpower.page.transformers.5",
+        "colour": 2105376
+      },
+      {
+        "text": "\n",
+        "colour": 2105376
+      },
+      {
+        "key": "book.energizedpower.page.transformers.7",
+        "colour": 2105376
+      },
+      {
+        "text": "\n",
+        "colour": 2105376
+      },
+      {
+        "key": "book.energizedpower.page.transformers.8",
+        "colour": 2105376
+      },
+      {
+        "text": "\n",
+        "colour": 2105376
+      },
+      {
+        "key": "book.energizedpower.page.transformers.9",
+        "colour": 2105376
+      }
+    ]
+  },
+  {
+    "pictures": [
+      "energizedpower:minecart_charger",
+      "energizedpower:minecart_uncharger",
+      "energizedpower:advanced_minecart_charger",
+      "energizedpower:advanced_minecart_uncharger",
+      "energizedpower:elite_minecart_charger",
+      "energizedpower:elite_minecart_uncharger"
+    ],
+    "blocks": [
+      "energizedpower:minecart_charger",
+      "energizedpower:minecart_uncharger",
+      "energizedpower:advanced_minecart_charger",
+      "energizedpower:advanced_minecart_uncharger",
+      "energizedpower:elite_minecart_charger",
+      "energizedpower:elite_minecart_uncharger"
+    ],
+    "runs": [
+      {
+        "key": "book.energizedpower.page.minecart_charger_uncharger.1",
+        "colour": 2105376
+      },
+      {
+        "text": " ",
+        "colour": 2105376
+      },
+      {
+        "key": "book.energizedpower.page.minecart_charger_uncharger.2",
+        "colour": 2105376
+      },
+      {
+        "text": "\n",
+        "colour": 2105376
+      },
+      {
+        "key": "book.energizedpower.page.minecart_charger_uncharger.3",
+        "colour": 2105376
+      }
+    ]
+  },
+  {
+    "pictures": [],
+    "blocks": [],
+    "runs": [
+      {
+        "key": "book.energizedpower.page.chapter.energy_blocks.energy_storage",
+        "colour": 2105376
+      },
+      {
+        "text": "\n\n",
+        "colour": 2105376
+      },
+      {
+        "key": "book.energizedpower.page.energy_blocks.table_of_contents.title",
+        "colour": 1601560,
+        "page": 55
+      }
+    ],
+    "title": "book.energizedpower.page.chapter.energy_blocks.energy_storage.title"
+  },
+  {
+    "pictures": [
+      "energizedpower:battery_box",
+      "energizedpower:advanced_battery_box",
+      "energizedpower:elite_battery_box"
+    ],
+    "blocks": [
+      "energizedpower:battery_box",
+      "energizedpower:advanced_battery_box",
+      "energizedpower:elite_battery_box"
+    ],
+    "runs": [
+      {
+        "key": "book.energizedpower.page.battery_boxes",
+        "colour": 2105376
+      }
+    ]
+  },
+  {
+    "pictures": [],
+    "blocks": [],
+    "runs": [
+      {
+        "key": "book.energizedpower.page.chapter.energy_blocks.energy_production",
+        "colour": 2105376
+      },
+      {
+        "text": "\n\n",
+        "colour": 2105376
+      },
+      {
+        "key": "book.energizedpower.page.energy_blocks.table_of_contents.title",
+        "colour": 1601560,
+        "page": 55
+      }
+    ],
+    "title": "book.energizedpower.page.chapter.energy_blocks.energy_production.title"
+  },
+  {
+    "pictures": [
+      "energizedpower:basic_solar_cell",
+      "energizedpower:advanced_solar_cell",
+      "energizedpower:reinforced_advanced_solar_cell",
+      "energizedpower:elite_solar_cell"
+    ],
+    "blocks": [],
+    "runs": [
+      {
+        "key": "book.energizedpower.page.solar_cells.1",
+        "colour": 2105376
+      },
+      {
+        "text": "\n",
+        "colour": 2105376
+      },
+      {
+        "key": "book.energizedpower.page.solar_cells.2",
+        "colour": 2105376
+      }
+    ]
+  },
+  {
+    "pictures": [
+      "energizedpower:solar_panel_1",
+      "energizedpower:solar_panel_2",
+      "energizedpower:solar_panel_3",
+      "energizedpower:solar_panel_4",
+      "energizedpower:solar_panel_5",
+      "energizedpower:solar_panel_6",
+      "energizedpower:solar_panel_7"
+    ],
+    "blocks": [
+      "energizedpower:solar_panel_1",
+      "energizedpower:solar_panel_2",
+      "energizedpower:solar_panel_3",
+      "energizedpower:solar_panel_4",
+      "energizedpower:solar_panel_5",
+      "energizedpower:solar_panel_6",
+      "energizedpower:solar_panel_7"
+    ],
+    "runs": [
+      {
+        "key": "book.energizedpower.page.solar_panels.1",
+        "colour": 2105376
+      },
+      {
+        "text": "\n",
+        "colour": 2105376
+      },
+      {
+        "key": "book.energizedpower.page.solar_panels.2",
+        "colour": 2105376
+      }
+    ]
+  },
+  {
+    "pictures": [
+      "energizedpower:coal_engine"
+    ],
+    "blocks": [
+      "energizedpower:coal_engine"
+    ],
+    "runs": [
+      {
+        "key": "book.energizedpower.page.coal_engine.1",
+        "colour": 2105376
+      },
+      {
+        "text": "\n\n",
+        "colour": 2105376
+      },
+      {
+        "key": "book.energizedpower.page.coal_engine.2",
+        "colour": 2105376
+      }
+    ]
+  },
+  {
+    "pictures": [
+      "energizedpower:heat_generator"
+    ],
+    "blocks": [
+      "energizedpower:heat_generator"
+    ],
+    "runs": [
+      {
+        "key": "book.energizedpower.page.heat_generator.1",
+        "colour": 2105376
+      },
+      {
+        "text": " ",
+        "colour": 2105376
+      },
+      {
+        "key": "book.energizedpower.page.heat_generator.2",
+        "colour": 2105376
+      },
+      {
+        "text": "\n",
+        "colour": 2105376
+      },
+      {
+        "key": "book.energizedpower.page.heat_generator.3",
+        "colour": 2105376
+      },
+      {
+        "text": " ",
+        "colour": 2105376
+      },
+      {
+        "key": "book.energizedpower.page.heat_generator.4",
+        "colour": 2105376
+      }
+    ]
+  },
+  {
+    "pictures": [
+      "energizedpower:thermal_generator"
+    ],
+    "blocks": [
+      "energizedpower:thermal_generator"
+    ],
+    "runs": [
+      {
+        "key": "book.energizedpower.page.thermal_generator.1",
+        "colour": 2105376
+      },
+      {
+        "text": "\n",
+        "colour": 2105376
+      },
+      {
+        "key": "book.energizedpower.page.thermal_generator.2",
+        "colour": 2105376
+      }
+    ]
+  },
+  {
+    "pictures": [
+      "energizedpower:lightning_generator"
+    ],
+    "blocks": [
+      "energizedpower:lightning_generator"
+    ],
+    "runs": [
+      {
+        "key": "book.energizedpower.page.lightning_generator.1",
+        "colour": 2105376
+      },
+      {
+        "text": "\n\n",
+        "colour": 2105376
+      },
+      {
+        "key": "book.energizedpower.page.lightning_generator.2",
+        "colour": 2105376
+      }
+    ]
+  },
+  {
+    "pictures": [],
+    "blocks": [],
+    "runs": [
+      {
+        "key": "book.energizedpower.page.chapter.energy_blocks.energy_consumption",
+        "colour": 2105376
+      },
+      {
+        "text": "\n\n",
+        "colour": 2105376
+      },
+      {
+        "key": "book.energizedpower.page.energy_blocks.table_of_contents.title",
+        "colour": 1601560,
+        "page": 55
+      }
+    ],
+    "title": "book.energizedpower.page.chapter.energy_blocks.energy_consumption.title"
+  },
+  {
+    "pictures": [
+      "energizedpower:powered_lamp"
+    ],
+    "blocks": [
+      "energizedpower:powered_lamp"
+    ],
+    "runs": [
+      {
+        "key": "book.energizedpower.page.powered_lamp",
+        "colour": 2105376
+      }
+    ]
+  },
+  {
+    "pictures": [
+      "energizedpower:powered_furnace",
+      "energizedpower:advanced_powered_furnace",
+      "energizedpower:elite_powered_furnace"
+    ],
+    "blocks": [
+      "energizedpower:powered_furnace",
+      "energizedpower:advanced_powered_furnace",
+      "energizedpower:elite_powered_furnace"
+    ],
+    "runs": [
+      {
+        "key": "book.energizedpower.page.powered_furnaces.1",
+        "colour": 2105376
+      },
+      {
+        "text": "\n",
+        "colour": 2105376
+      },
+      {
+        "key": "book.energizedpower.page.powered_furnaces.2",
+        "colour": 2105376
+      }
+    ]
+  },
+  {
+    "pictures": [
+      "energizedpower:auto_crafter",
+      "energizedpower:advanced_auto_crafter",
+      "energizedpower:elite_auto_crafter"
+    ],
+    "blocks": [
+      "energizedpower:auto_crafter",
+      "energizedpower:advanced_auto_crafter",
+      "energizedpower:elite_auto_crafter"
+    ],
+    "runs": [
+      {
+        "key": "book.energizedpower.page.auto_crafters.1",
+        "colour": 2105376
+      },
+      {
+        "text": "\n",
+        "colour": 2105376
+      },
+      {
+        "key": "book.energizedpower.page.auto_crafters.2",
+        "colour": 2105376
+      },
+      {
+        "text": "\n",
+        "colour": 2105376
+      },
+      {
+        "key": "book.energizedpower.page.auto_crafters.3",
+        "colour": 2105376
+      },
+      {
+        "text": "\n",
+        "colour": 2105376
+      },
+      {
+        "key": "book.energizedpower.page.auto_crafters.4",
+        "colour": 2105376
+      }
+    ]
+  },
+  {
+    "pictures": [
+      "energizedpower:crusher",
+      "energizedpower:advanced_crusher"
+    ],
+    "blocks": [
+      "energizedpower:crusher",
+      "energizedpower:advanced_crusher"
+    ],
+    "runs": [
+      {
+        "key": "book.energizedpower.page.crushers.1",
+        "colour": 2105376
+      },
+      {
+        "text": "\n",
+        "colour": 2105376
+      },
+      {
+        "key": "book.energizedpower.page.crushers.2",
+        "colour": 2105376
+      }
+    ]
+  },
+  {
+    "pictures": [
+      "energizedpower:pulverizer",
+      "energizedpower:advanced_pulverizer"
+    ],
+    "blocks": [
+      "energizedpower:pulverizer",
+      "energizedpower:advanced_pulverizer"
+    ],
+    "runs": [
+      {
+        "key": "book.energizedpower.page.pulverizers.1",
+        "colour": 2105376
+      },
+      {
+        "text": "\n",
+        "colour": 2105376
+      },
+      {
+        "key": "book.energizedpower.page.pulverizers.2",
+        "colour": 2105376
+      }
+    ]
+  },
+  {
+    "pictures": [
+      "energizedpower:sawmill"
+    ],
+    "blocks": [
+      "energizedpower:sawmill"
+    ],
+    "runs": [
+      {
+        "key": "book.energizedpower.page.sawmill.1",
+        "colour": 2105376
+      },
+      {
+        "text": "\n\n",
+        "colour": 2105376
+      },
+      {
+        "key": "book.energizedpower.page.sawmill.2",
+        "colour": 2105376
+      }
+    ]
+  },
+  {
+    "pictures": [
+      "energizedpower:compressor"
+    ],
+    "blocks": [
+      "energizedpower:compressor"
+    ],
+    "runs": [
+      {
+        "key": "book.energizedpower.page.compressor",
+        "colour": 2105376
+      }
+    ]
+  },
+  {
+    "pictures": [
+      "energizedpower:metal_press"
+    ],
+    "blocks": [
+      "energizedpower:metal_press"
+    ],
+    "runs": [
+      {
+        "key": "book.energizedpower.page.metal_press.1",
+        "colour": 2105376
+      },
+      {
+        "text": "\n",
+        "colour": 2105376
+      },
+      {
+        "key": "book.energizedpower.page.metal_press.2",
+        "colour": 2105376
+      }
+    ]
+  },
+  {
+    "pictures": [
+      "energizedpower:auto_press_mold_maker"
+    ],
+    "blocks": [
+      "energizedpower:auto_press_mold_maker"
+    ],
+    "runs": [
+      {
+        "key": "book.energizedpower.page.auto_press_mold_maker",
+        "colour": 2105376
+      }
+    ]
+  },
+  {
+    "pictures": [
+      "energizedpower:auto_stonecutter"
+    ],
+    "blocks": [
+      "energizedpower:auto_stonecutter"
+    ],
+    "runs": [
+      {
+        "key": "book.energizedpower.page.auto_stonecutter",
+        "colour": 2105376
+      }
+    ]
+  },
+  {
+    "pictures": [
+      "energizedpower:assembling_machine"
+    ],
+    "blocks": [
+      "energizedpower:assembling_machine"
+    ],
+    "runs": [
+      {
+        "key": "book.energizedpower.page.assembling_machine",
+        "colour": 2105376
+      }
+    ]
+  },
+  {
+    "pictures": [
+      "energizedpower:plant_growth_chamber"
+    ],
+    "blocks": [
+      "energizedpower:plant_growth_chamber"
+    ],
+    "runs": [
+      {
+        "key": "book.energizedpower.page.plant_growth_chamber.1",
+        "colour": 2105376
+      },
+      {
+        "text": "\n",
+        "colour": 2105376
+      },
+      {
+        "key": "book.energizedpower.page.plant_growth_chamber.2",
+        "colour": 2105376
+      },
+      {
+        "text": "\n",
+        "colour": 2105376
+      },
+      {
+        "key": "book.energizedpower.page.plant_growth_chamber.3",
+        "colour": 2105376
+      },
+      {
+        "text": "\n",
+        "colour": 2105376
+      },
+      {
+        "key": "book.energizedpower.page.plant_growth_chamber.4",
+        "colour": 2105376
+      },
+      {
+        "text": "\n",
+        "colour": 2105376
+      },
+      {
+        "key": "book.energizedpower.page.plant_growth_chamber.5",
+        "colour": 2105376
+      },
+      {
+        "text": "\n",
+        "colour": 2105376
+      },
+      {
+        "key": "book.energizedpower.page.plant_growth_chamber.6",
+        "colour": 2105376
+      }
+    ]
+  },
+  {
+    "pictures": [
+      "energizedpower:fluid_freezer"
+    ],
+    "blocks": [
+      "energizedpower:fluid_freezer"
+    ],
+    "runs": [
+      {
+        "key": "book.energizedpower.page.fluid_freezer.1",
+        "colour": 2105376
+      },
+      {
+        "text": " ",
+        "colour": 2105376
+      },
+      {
+        "key": "book.energizedpower.page.fluid_freezer.2",
+        "colour": 2105376
+      }
+    ]
+  },
+  {
+    "pictures": [
+      "energizedpower:stone_liquefier"
+    ],
+    "blocks": [
+      "energizedpower:stone_liquefier"
+    ],
+    "runs": [
+      {
+        "key": "book.energizedpower.page.stone_liquefier.1",
+        "colour": 2105376
+      },
+      {
+        "text": " ",
+        "colour": 2105376
+      },
+      {
+        "key": "book.energizedpower.page.stone_liquefier.2",
+        "colour": 2105376
+      }
+    ]
+  },
+  {
+    "pictures": [
+      "energizedpower:stone_solidifier"
+    ],
+    "blocks": [
+      "energizedpower:stone_solidifier"
+    ],
+    "runs": [
+      {
+        "key": "book.energizedpower.page.stone_solidifier.1",
+        "colour": 2105376
+      },
+      {
+        "text": " ",
+        "colour": 2105376
+      },
+      {
+        "key": "book.energizedpower.page.stone_solidifier.2",
+        "colour": 2105376
+      }
+    ]
+  },
+  {
+    "pictures": [
+      "energizedpower:filtration_plant"
+    ],
+    "blocks": [
+      "energizedpower:filtration_plant"
+    ],
+    "runs": [
+      {
+        "key": "book.energizedpower.page.filtration_plant",
+        "colour": 2105376
+      }
+    ]
+  },
+  {
+    "pictures": [
+      "energizedpower:fluid_transposer"
+    ],
+    "blocks": [
+      "energizedpower:fluid_transposer"
+    ],
+    "runs": [
+      {
+        "key": "book.energizedpower.page.fluid_transposer",
+        "colour": 2105376
+      }
+    ]
+  },
+  {
+    "pictures": [
+      "energizedpower:induction_smelter"
+    ],
+    "blocks": [
+      "energizedpower:induction_smelter"
+    ],
+    "runs": [
+      {
+        "key": "book.energizedpower.page.induction_smelter",
+        "colour": 2105376
+      }
+    ]
+  },
+  {
+    "pictures": [
+      "energizedpower:block_placer"
+    ],
+    "blocks": [
+      "energizedpower:block_placer"
+    ],
+    "runs": [
+      {
+        "key": "book.energizedpower.page.block_placer.1",
+        "colour": 2105376
+      },
+      {
+        "text": "\n\n",
+        "colour": 2105376
+      },
+      {
+        "key": "book.energizedpower.page.block_placer.2",
+        "colour": 2105376
+      }
+    ]
+  },
+  {
+    "pictures": [
+      "energizedpower:fluid_filler",
+      "energizedpower:fluid_drainer"
+    ],
+    "blocks": [
+      "energizedpower:fluid_filler",
+      "energizedpower:fluid_drainer"
+    ],
+    "runs": [
+      {
+        "key": "book.energizedpower.page.fluid_filler_fluid_drainer",
+        "colour": 2105376
+      }
+    ]
+  },
+  {
+    "pictures": [
+      "energizedpower:fluid_pump",
+      "energizedpower:advanced_fluid_pump"
+    ],
+    "blocks": [
+      "energizedpower:fluid_pump",
+      "energizedpower:advanced_fluid_pump"
+    ],
+    "runs": [
+      {
+        "key": "book.energizedpower.page.fluid_pumps",
+        "colour": 2105376
+      }
+    ]
+  },
+  {
+    "pictures": [
+      "energizedpower:charger",
+      "energizedpower:uncharger",
+      "energizedpower:advanced_charger",
+      "energizedpower:advanced_uncharger",
+      "energizedpower:elite_charger",
+      "energizedpower:elite_uncharger"
+    ],
+    "blocks": [
+      "energizedpower:charger",
+      "energizedpower:uncharger",
+      "energizedpower:advanced_charger",
+      "energizedpower:advanced_uncharger",
+      "energizedpower:elite_charger",
+      "energizedpower:elite_uncharger"
+    ],
+    "runs": [
+      {
+        "key": "book.energizedpower.page.charger_uncharger.1",
+        "colour": 2105376
+      },
+      {
+        "text": "\n",
+        "colour": 2105376
+      },
+      {
+        "key": "book.energizedpower.page.charger_uncharger.2",
+        "colour": 2105376
+      }
+    ]
+  },
+  {
+    "pictures": [
+      "energizedpower:charging_station"
+    ],
+    "blocks": [
+      "energizedpower:charging_station"
+    ],
+    "runs": [
+      {
+        "key": "book.energizedpower.page.charging_station",
+        "colour": 2105376
+      }
+    ]
+  },
+  {
+    "pictures": [
+      "energizedpower:crystal_growth_chamber"
+    ],
+    "blocks": [
+      "energizedpower:crystal_growth_chamber"
+    ],
+    "runs": [
+      {
+        "key": "book.energizedpower.page.crystal_growth_chamber",
+        "colour": 2105376
+      }
+    ]
+  },
+  {
+    "pictures": [
+      "energizedpower:energizer"
+    ],
+    "blocks": [
+      "energizedpower:energizer"
+    ],
+    "runs": [
+      {
+        "key": "book.energizedpower.page.energizer",
+        "colour": 2105376
+      }
+    ]
+  },
+  {
+    "pictures": [
+      "energizedpower:weather_controller"
+    ],
+    "blocks": [
+      "energizedpower:weather_controller"
+    ],
+    "runs": [
+      {
+        "key": "book.energizedpower.page.weather_controller.1",
+        "colour": 2105376
+      },
+      {
+        "text": "\n\n",
+        "colour": 2105376
+      },
+      {
+        "key": "book.energizedpower.page.weather_controller.2",
+        "colour": 2105376
+      },
+      {
+        "text": "\n\n",
+        "colour": 2105376
+      },
+      {
+        "key": "book.energizedpower.page.weather_controller.3",
+        "colour": 2105376
+      }
+    ]
+  },
+  {
+    "pictures": [
+      "energizedpower:time_controller"
+    ],
+    "blocks": [
+      "energizedpower:time_controller"
+    ],
+    "runs": [
+      {
+        "key": "book.energizedpower.page.time_controller.1",
+        "colour": 2105376
+      },
+      {
+        "text": "\n\n",
+        "colour": 2105376
+      },
+      {
+        "key": "book.energizedpower.page.time_controller.2",
+        "colour": 2105376
+      },
+      {
+        "text": "\n\n",
+        "colour": 2105376
+      },
+      {
+        "key": "book.energizedpower.page.time_controller.3",
+        "colour": 2105376
+      },
+      {
+        "text": "\n\n",
+        "colour": 2105376
+      },
+      {
+        "key": "book.energizedpower.page.time_controller.4",
+        "colour": 2105376
+      }
+    ]
+  },
+  {
+    "pictures": [
+      "energizedpower:teleporter_matrix"
+    ],
+    "blocks": [],
+    "runs": [
+      {
+        "key": "book.energizedpower.page.teleporter_matrix.1",
+        "colour": 2105376
+      },
+      {
+        "text": "\n\n",
+        "colour": 2105376
+      },
+      {
+        "key": "book.energizedpower.page.teleporter_matrix.2",
+        "colour": 2105376
+      }
+    ]
+  },
+  {
+    "pictures": [
+      "energizedpower:teleporter"
+    ],
+    "blocks": [
+      "energizedpower:teleporter"
+    ],
+    "runs": [
+      {
+        "key": "book.energizedpower.page.teleporter.1",
+        "colour": 2105376
+      },
+      {
+        "text": "\n\n",
+        "colour": 2105376
+      },
+      {
+        "key": "book.energizedpower.page.teleporter.2",
+        "colour": 2105376
+      },
+      {
+        "text": "\n\n",
+        "colour": 2105376
+      },
+      {
+        "key": "book.energizedpower.page.teleporter.3.1",
+        "colour": 2105376
+      },
+      {
+        "text": " [",
+        "colour": 2105376
+      },
+      {
+        "key": "key.energizedpower.teleporter.use",
+        "colour": 2105376
+      },
+      {
+        "text": "] ",
+        "colour": 2105376
+      },
+      {
+        "key": "book.energizedpower.page.teleporter.3.2",
+        "colour": 2105376
+      }
+    ]
+  },
+  {
+    "pictures": [],
+    "blocks": [],
+    "runs": [
+      {
+        "key": "book.energizedpower.page.chapter.fluid_blocks",
+        "colour": 2105376
+      },
+      {
+        "text": "\n\n",
+        "colour": 2105376
+      },
+      {
+        "key": "book.energizedpower.page.table_of_contents.title",
+        "colour": 1601560,
+        "page": 3
+      }
+    ],
+    "title": "book.energizedpower.page.chapter.fluid_blocks.title"
+  },
+  {
+    "pictures": [
+      "energizedpower:copper_fluid_pipe",
+      "energizedpower:fluid_pipe",
+      "energizedpower:golden_fluid_pipe",
+      "energizedpower:steel_fluid_pipe",
+      "energizedpower:pressurized_fluid_pipe"
+    ],
+    "blocks": [
+      "energizedpower:copper_fluid_pipe",
+      "energizedpower:fluid_pipe",
+      "energizedpower:golden_fluid_pipe",
+      "energizedpower:steel_fluid_pipe",
+      "energizedpower:pressurized_fluid_pipe"
+    ],
+    "runs": [
+      {
+        "key": "book.energizedpower.page.fluid_pipes.1",
+        "colour": 2105376
+      },
+      {
+        "text": "\n",
+        "colour": 2105376
+      },
+      {
+        "key": "book.energizedpower.page.fluid_pipes.2",
+        "colour": 2105376
+      },
+      {
+        "text": "\n",
+        "colour": 2105376
+      },
+      {
+        "key": "book.energizedpower.page.fluid_pipes.3",
+        "colour": 2105376
+      },
+      {
+        "text": "\n",
+        "colour": 2105376
+      }
+    ]
+  },
+  {
+    "pictures": [
+      "energizedpower:fluid_tank_small",
+      "energizedpower:fluid_tank_medium",
+      "energizedpower:fluid_tank_large"
+    ],
+    "blocks": [
+      "energizedpower:fluid_tank_small",
+      "energizedpower:fluid_tank_medium",
+      "energizedpower:fluid_tank_large"
+    ],
+    "runs": [
+      {
+        "key": "book.energizedpower.page.fluid_tanks.1",
+        "colour": 2105376
+      },
+      {
+        "text": "\n",
+        "colour": 2105376
+      },
+      {
+        "key": "book.energizedpower.page.fluid_tanks.2",
+        "colour": 2105376
+      }
+    ]
+  },
+  {
+    "pictures": [
+      "energizedpower:xp_storage_tiny",
+      "energizedpower:xp_storage_small",
+      "energizedpower:xp_storage_medium",
+      "energizedpower:xp_storage_large",
+      "energizedpower:xp_storage_giant"
+    ],
+    "blocks": [
+      "energizedpower:xp_storage_tiny",
+      "energizedpower:xp_storage_small",
+      "energizedpower:xp_storage_medium",
+      "energizedpower:xp_storage_large",
+      "energizedpower:xp_storage_giant"
+    ],
+    "runs": [
+      {
+        "key": "book.energizedpower.page.xp_storages.1",
+        "colour": 2105376
+      },
+      {
+        "text": " ",
+        "colour": 2105376
+      },
+      {
+        "key": "book.energizedpower.page.xp_storages.2",
+        "colour": 2105376
+      }
+    ]
+  },
+  {
+    "pictures": [
+      "energizedpower:drain"
+    ],
+    "blocks": [
+      "energizedpower:drain"
+    ],
+    "runs": [
+      {
+        "key": "book.energizedpower.page.drain.1",
+        "colour": 2105376
+      },
+      {
+        "text": "\n",
+        "colour": 2105376
+      },
+      {
+        "key": "book.energizedpower.page.drain.2",
+        "colour": 2105376
+      }
+    ]
+  },
+  {
+    "pictures": [
+      "energizedpower:xp_drain"
+    ],
+    "blocks": [
+      "energizedpower:xp_drain"
+    ],
+    "runs": [
+      {
+        "key": "book.energizedpower.page.xp_drain.1",
+        "colour": 2105376
+      },
+      {
+        "text": "\n",
+        "colour": 2105376
+      },
+      {
+        "key": "tooltip.energizedpower.xp_drain.txt.shift",
+        "colour": 2105376
+      }
+    ]
+  },
+  {
+    "pictures": [],
+    "blocks": [],
+    "runs": [
+      {
+        "key": "book.energizedpower.page.chapter.item_transportation",
+        "colour": 2105376
+      },
+      {
+        "text": "\n\n",
+        "colour": 2105376
+      },
+      {
+        "key": "book.energizedpower.page.table_of_contents.title",
+        "colour": 1601560,
+        "page": 3
+      }
+    ],
+    "title": "book.energizedpower.page.chapter.item_transportation.title"
+  },
+  {
+    "pictures": [
+      "energizedpower:item_conveyor_belt",
+      "energizedpower:fast_item_conveyor_belt",
+      "energizedpower:express_item_conveyor_belt",
+      "energizedpower:turbo_item_conveyor_belt"
+    ],
+    "blocks": [
+      "energizedpower:item_conveyor_belt",
+      "energizedpower:fast_item_conveyor_belt",
+      "energizedpower:express_item_conveyor_belt",
+      "energizedpower:turbo_item_conveyor_belt"
+    ],
+    "runs": [
+      {
+        "key": "book.energizedpower.page.item_conveyor_belt.1",
+        "colour": 2105376
+      },
+      {
+        "text": "\n",
+        "colour": 2105376
+      },
+      {
+        "key": "book.energizedpower.page.item_conveyor_belt.2",
+        "colour": 2105376
+      },
+      {
+        "text": "\n",
+        "colour": 2105376
+      },
+      {
+        "key": "book.energizedpower.page.item_conveyor_belt.3",
+        "colour": 2105376
+      },
+      {
+        "text": "\n",
+        "colour": 2105376
+      },
+      {
+        "key": "book.energizedpower.page.item_conveyor_belt.4",
+        "colour": 2105376
+      },
+      {
+        "text": "\n",
+        "colour": 2105376
+      },
+      {
+        "key": "book.energizedpower.page.item_conveyor_belt.5",
+        "colour": 2105376
+      },
+      {
+        "text": "\n",
+        "colour": 2105376
+      },
+      {
+        "key": "book.energizedpower.page.item_conveyor_belt.6",
+        "colour": 2105376
+      }
+    ]
+  },
+  {
+    "pictures": [
+      "energizedpower:item_conveyor_belt_loader",
+      "energizedpower:fast_item_conveyor_belt_loader",
+      "energizedpower:express_item_conveyor_belt_loader",
+      "energizedpower:turbo_item_conveyor_belt_loader"
+    ],
+    "blocks": [
+      "energizedpower:item_conveyor_belt_loader",
+      "energizedpower:fast_item_conveyor_belt_loader",
+      "energizedpower:express_item_conveyor_belt_loader",
+      "energizedpower:turbo_item_conveyor_belt_loader"
+    ],
+    "runs": [
+      {
+        "key": "book.energizedpower.page.item_conveyor_belt_loader.1",
+        "colour": 2105376
+      },
+      {
+        "text": "\n",
+        "colour": 2105376
+      },
+      {
+        "key": "book.energizedpower.page.item_conveyor_belt_loader.2",
+        "colour": 2105376
+      },
+      {
+        "text": "\n",
+        "colour": 2105376
+      },
+      {
+        "key": "book.energizedpower.page.item_conveyor_belt_loader.3",
+        "colour": 2105376
+      },
+      {
+        "text": "\n",
+        "colour": 2105376
+      },
+      {
+        "key": "book.energizedpower.page.item_conveyor_belt_loader.4",
+        "colour": 2105376
+      },
+      {
+        "text": "\n",
+        "colour": 2105376
+      },
+      {
+        "key": "book.energizedpower.page.item_conveyor_belt_loader.5",
+        "colour": 2105376
+      }
+    ]
+  },
+  {
+    "pictures": [
+      "energizedpower:item_conveyor_belt_sorter",
+      "energizedpower:fast_item_conveyor_belt_sorter",
+      "energizedpower:express_item_conveyor_belt_sorter",
+      "energizedpower:turbo_item_conveyor_belt_sorter"
+    ],
+    "blocks": [
+      "energizedpower:item_conveyor_belt_sorter",
+      "energizedpower:fast_item_conveyor_belt_sorter",
+      "energizedpower:express_item_conveyor_belt_sorter",
+      "energizedpower:turbo_item_conveyor_belt_sorter"
+    ],
+    "runs": [
+      {
+        "key": "book.energizedpower.page.item_conveyor_belt_sorter.1",
+        "colour": 2105376
+      },
+      {
+        "text": "\n",
+        "colour": 2105376
+      },
+      {
+        "key": "book.energizedpower.page.item_conveyor_belt_sorter.2",
+        "colour": 2105376
+      },
+      {
+        "text": "\n",
+        "colour": 2105376
+      },
+      {
+        "key": "book.energizedpower.page.item_conveyor_belt_sorter.3",
+        "colour": 2105376
+      },
+      {
+        "text": "\n",
+        "colour": 2105376
+      },
+      {
+        "key": "book.energizedpower.page.item_conveyor_belt_sorter.4",
+        "colour": 2105376
+      },
+      {
+        "text": "\n",
+        "colour": 2105376
+      },
+      {
+        "key": "book.energizedpower.page.item_conveyor_belt_sorter.5",
+        "colour": 2105376
+      },
+      {
+        "text": "\n",
+        "colour": 2105376
+      },
+      {
+        "key": "book.energizedpower.page.item_conveyor_belt_sorter.6",
+        "colour": 2105376
+      },
+      {
+        "text": "\n",
+        "colour": 2105376
+      },
+      {
+        "key": "book.energizedpower.page.item_conveyor_belt_sorter.7",
+        "colour": 2105376
+      },
+      {
+        "text": "\n",
+        "colour": 2105376
+      },
+      {
+        "key": "book.energizedpower.page.item_conveyor_belt_sorter.8",
+        "colour": 2105376
+      },
+      {
+        "text": "\n",
+        "colour": 2105376
+      },
+      {
+        "key": "book.energizedpower.page.item_conveyor_belt_sorter.9",
+        "colour": 2105376
+      }
+    ]
+  },
+  {
+    "pictures": [
+      "energizedpower:item_conveyor_belt_switch",
+      "energizedpower:fast_item_conveyor_belt_switch",
+      "energizedpower:express_item_conveyor_belt_switch",
+      "energizedpower:turbo_item_conveyor_belt_switch"
+    ],
+    "blocks": [
+      "energizedpower:item_conveyor_belt_switch",
+      "energizedpower:fast_item_conveyor_belt_switch",
+      "energizedpower:express_item_conveyor_belt_switch",
+      "energizedpower:turbo_item_conveyor_belt_switch"
+    ],
+    "runs": [
+      {
+        "key": "book.energizedpower.page.item_conveyor_belt_switch.1",
+        "colour": 2105376
+      },
+      {
+        "text": " ",
+        "colour": 2105376
+      },
+      {
+        "key": "book.energizedpower.page.item_conveyor_belt_switch.2",
+        "colour": 2105376
+      }
+    ]
+  },
+  {
+    "pictures": [
+      "energizedpower:item_conveyor_belt_splitter",
+      "energizedpower:fast_item_conveyor_belt_splitter",
+      "energizedpower:express_item_conveyor_belt_splitter",
+      "energizedpower:turbo_item_conveyor_belt_splitter"
+    ],
+    "blocks": [
+      "energizedpower:item_conveyor_belt_splitter",
+      "energizedpower:fast_item_conveyor_belt_splitter",
+      "energizedpower:express_item_conveyor_belt_splitter",
+      "energizedpower:turbo_item_conveyor_belt_splitter"
+    ],
+    "runs": [
+      {
+        "key": "book.energizedpower.page.item_conveyor_belt_splitter",
+        "colour": 2105376
+      }
+    ]
+  },
+  {
+    "pictures": [
+      "energizedpower:item_conveyor_belt_merger",
+      "energizedpower:fast_item_conveyor_belt_merger",
+      "energizedpower:express_item_conveyor_belt_merger",
+      "energizedpower:turbo_item_conveyor_belt_merger"
+    ],
+    "blocks": [
+      "energizedpower:item_conveyor_belt_merger",
+      "energizedpower:fast_item_conveyor_belt_merger",
+      "energizedpower:express_item_conveyor_belt_merger",
+      "energizedpower:turbo_item_conveyor_belt_merger"
+    ],
+    "runs": [
+      {
+        "key": "book.energizedpower.page.item_conveyor_belt_merger",
+        "colour": 2105376
+      }
+    ]
+  },
+  {
+    "pictures": [
+      "energizedpower:item_silo_tiny",
+      "energizedpower:item_silo_small",
+      "energizedpower:item_silo_medium",
+      "energizedpower:item_silo_large",
+      "energizedpower:item_silo_giant"
+    ],
+    "blocks": [
+      "energizedpower:item_silo_tiny",
+      "energizedpower:item_silo_small",
+      "energizedpower:item_silo_medium",
+      "energizedpower:item_silo_large",
+      "energizedpower:item_silo_giant"
+    ],
+    "runs": [
+      {
+        "key": "book.energizedpower.page.item_silos.1",
+        "colour": 2105376
+      },
+      {
+        "text": " ",
+        "colour": 2105376
+      },
+      {
+        "key": "book.energizedpower.page.item_silos.2",
+        "colour": 2105376
+      },
+      {
+        "text": "\n",
+        "colour": 2105376
+      },
+      {
+        "key": "book.energizedpower.page.item_silos.3",
+        "colour": 2105376
+      }
+    ]
+  },
+  {
+    "pictures": [],
+    "blocks": [],
+    "runs": [
+      {
+        "key": "book.energizedpower.page.chapter.fluids",
+        "colour": 2105376
+      },
+      {
+        "text": "\n\n",
+        "colour": 2105376
+      },
+      {
+        "key": "book.energizedpower.page.table_of_contents.title",
+        "colour": 1601560,
+        "page": 3
+      }
+    ],
+    "title": "book.energizedpower.page.chapter.fluids.title"
+  },
+  {
+    "pictures": [
+      "energizedpower:dirty_water_bucket"
+    ],
+    "blocks": [],
+    "runs": [
+      {
+        "key": "book.energizedpower.page.dirty_water.1",
+        "colour": 2105376
+      },
+      {
+        "text": "\n",
+        "colour": 2105376
+      },
+      {
+        "key": "book.energizedpower.page.dirty_water.2",
+        "colour": 2105376
+      }
+    ]
+  },
+  {
+    "pictures": [
+      "energizedpower:liquid_xp_bucket"
+    ],
+    "blocks": [],
+    "runs": [
+      {
+        "key": "book.energizedpower.page.liquid_xp.1",
+        "colour": 2105376
+      },
+      {
+        "text": "\n",
+        "colour": 2105376
+      },
+      {
+        "key": "book.energizedpower.page.liquid_xp.2",
+        "colour": 2105376
+      },
+      {
+        "text": "\n",
+        "colour": 2105376
+      },
+      {
+        "key": "book.energizedpower.page.liquid_xp.3",
+        "colour": 2105376
+      }
+    ]
+  },
+  {
+    "pictures": [],
+    "blocks": [],
+    "runs": [
+      {
+        "key": "book.energizedpower.page.chapter.machine_configuration",
+        "colour": 2105376
+      },
+      {
+        "text": "\n\n",
+        "colour": 2105376
+      },
+      {
+        "key": "book.energizedpower.page.table_of_contents.title",
+        "colour": 1601560,
+        "page": 3
+      }
+    ],
+    "title": "book.energizedpower.page.chapter.machine_configuration.title"
+  },
+  {
+    "pictures": [
+      "@upgrade_view"
+    ],
+    "blocks": [],
+    "runs": [
+      {
+        "key": "book.energizedpower.page.upgrade_configuration",
+        "colour": 2105376
+      }
+    ]
+  },
+  {
+    "pictures": [
+      "@redstone_mode_ignore",
+      "@redstone_mode_high",
+      "@redstone_mode_low"
+    ],
+    "blocks": [],
+    "runs": [
+      {
+        "key": "book.energizedpower.page.redstone_mode_configuration.1",
+        "colour": 2105376
+      },
+      {
+        "text": "\n\n• ",
+        "colour": 2105376
+      },
+      {
+        "key": "book.energizedpower.page.redstone_mode_configuration.2",
+        "colour": 2105376
+      },
+      {
+        "text": "\n\n• ",
+        "colour": 2105376
+      },
+      {
+        "key": "book.energizedpower.page.redstone_mode_configuration.3",
+        "colour": 2105376
+      },
+      {
+        "text": "\n\n• ",
+        "colour": 2105376
+      },
+      {
+        "key": "book.energizedpower.page.redstone_mode_configuration.4",
+        "colour": 2105376
+      }
+    ]
+  },
+  {
+    "pictures": [
+      "@comparator_mode_item",
+      "@comparator_mode_fluid",
+      "@comparator_mode_energy"
+    ],
+    "blocks": [],
+    "runs": [
+      {
+        "key": "book.energizedpower.page.comparator_mode_configuration.1",
+        "colour": 2105376
+      },
+      {
+        "text": "\n\n• ",
+        "colour": 2105376
+      },
+      {
+        "key": "book.energizedpower.page.comparator_mode_configuration.2",
+        "colour": 2105376
+      },
+      {
+        "text": "\n\n• ",
+        "colour": 2105376
+      },
+      {
+        "key": "book.energizedpower.page.comparator_mode_configuration.3",
+        "colour": 2105376
+      },
+      {
+        "text": "\n\n• ",
+        "colour": 2105376
+      },
+      {
+        "key": "book.energizedpower.page.comparator_mode_configuration.4",
+        "colour": 2105376
+      }
+    ]
+  },
+  {
+    "pictures": [
+      "@io_configuration_view"
+    ],
+    "blocks": [],
+    "runs": [
+      {
+        "key": "book.energizedpower.page.io_configuration.1",
+        "colour": 2105376
+      },
+      {
+        "text": "\n",
+        "colour": 2105376
+      },
+      {
+        "key": "book.energizedpower.page.io_configuration.2",
+        "colour": 2105376
+      },
+      {
+        "text": " ",
+        "colour": 2105376
+      },
+      {
+        "key": "book.energizedpower.page.io_configuration.3",
+        "colour": 2105376
+      },
+      {
+        "text": "\n• ",
+        "colour": 2105376
+      },
+      {
+        "key": "book.energizedpower.page.io_configuration.3.1",
+        "colour": 2105376
+      },
+      {
+        "text": "\n• ",
+        "colour": 2105376
+      },
+      {
+        "key": "book.energizedpower.page.io_configuration.3.2",
+        "colour": 2105376
+      },
+      {
+        "text": "\n• ",
+        "colour": 2105376
+      },
+      {
+        "key": "book.energizedpower.page.io_configuration.3.3",
+        "colour": 2105376
+      },
+      {
+        "text": "\n",
+        "colour": 2105376
+      },
+      {
+        "key": "book.energizedpower.page.io_configuration.4",
+        "colour": 2105376
+      },
+      {
+        "text": "\n\n",
+        "colour": 2105376
+      },
+      {
+        "key": "book.energizedpower.page.io_configuration.5",
+        "colour": 2105376
+      },
+      {
+        "text": " ",
+        "colour": 2105376
+      },
+      {
+        "key": "book.energizedpower.page.io_configuration.6",
+        "colour": 2105376
+      },
+      {
+        "text": "\n\n",
+        "colour": 2105376
+      },
+      {
+        "key": "book.energizedpower.page.io_configuration.7",
+        "colour": 2105376
+      },
+      {
+        "text": " ",
+        "colour": 2105376
+      },
+      {
+        "key": "book.energizedpower.page.io_configuration.8",
+        "colour": 2105376
+      },
+      {
+        "text": "\n\n",
+        "colour": 2105376
+      },
+      {
+        "key": "book.energizedpower.page.io_configuration.9",
+        "colour": 2105376
+      },
+      {
+        "text": "\n• ",
+        "colour": 2105376
+      },
+      {
+        "key": "book.energizedpower.page.io_configuration.9.1.1",
+        "colour": 2105376
+      },
+      {
+        "key": "book.energizedpower.page.io_configuration.9.1.2",
+        "colour": 2105376
+      },
+      {
+        "text": "\n• ",
+        "colour": 2105376
+      },
+      {
+        "key": "book.energizedpower.page.io_configuration.9.2.1",
+        "colour": 2105376
+      },
+      {
+        "key": "book.energizedpower.page.io_configuration.9.2.2",
+        "colour": 2105376
+      },
+      {
+        "text": "\n• ",
+        "colour": 2105376
+      },
+      {
+        "key": "book.energizedpower.page.io_configuration.9.3.1",
+        "colour": 2105376
+      },
+      {
+        "key": "book.energizedpower.page.io_configuration.9.3.2",
+        "colour": 2105376
+      },
+      {
+        "text": "\n• ",
+        "colour": 2105376
+      },
+      {
+        "key": "book.energizedpower.page.io_configuration.9.4.1",
+        "colour": 2105376
+      },
+      {
+        "key": "book.energizedpower.page.io_configuration.9.4.2",
+        "colour": 2105376
+      }
+    ]
+  },
+  {
+    "pictures": [],
+    "blocks": [],
+    "runs": [
+      {
+        "key": "book.energizedpower.page.chapter.entities",
+        "colour": 2105376
+      },
+      {
+        "text": "\n\n",
+        "colour": 2105376
+      },
+      {
+        "key": "book.energizedpower.page.table_of_contents.title",
+        "colour": 1601560,
+        "page": 3
+      }
+    ],
+    "title": "book.energizedpower.page.chapter.entities.title"
+  },
+  {
+    "pictures": [
+      "energizedpower:battery_box_minecart",
+      "energizedpower:advanced_battery_box_minecart",
+      "energizedpower:elite_battery_box_minecart"
+    ],
+    "blocks": [],
+    "runs": [
+      {
+        "key": "book.energizedpower.page.battery_box_minecarts",
+        "colour": 2105376
+      }
+    ]
+  },
+  {
+    "pictures": [
+      "energizedpower:basic_machine_frame"
+    ],
+    "blocks": [
+      "energizedpower:basic_machine_frame"
+    ],
+    "runs": [
+      {
+        "key": "book.energizedpower.page.chapter.structures",
+        "colour": 2105376
+      },
+      {
+        "text": "\n\n",
+        "colour": 2105376
+      },
+      {
+        "key": "book.energizedpower.page.table_of_contents.title",
+        "colour": 1601560,
+        "page": 3
+      }
+    ],
+    "title": "book.energizedpower.page.chapter.structures.title"
+  },
+  {
+    "pictures": [],
+    "blocks": [],
+    "runs": [
+      {
+        "key": "book.energizedpower.page.electrician.title",
+        "colour": 11561472
+      },
+      {
+        "text": "\n\n",
+        "colour": 11561472
+      },
+      {
+        "key": "book.energizedpower.page.electrician.1",
+        "colour": 2105376
+      },
+      {
+        "text": "\n\n",
+        "colour": 2105376
+      },
+      {
+        "key": "book.energizedpower.page.electrician.2",
+        "colour": 2105376
+      },
+      {
+        "text": "\n\n",
+        "colour": 2105376
+      },
+      {
+        "key": "book.energizedpower.page.electrician.3",
+        "colour": 2105376
+      }
+    ]
+  },
+  {
+    "pictures": [],
+    "blocks": [],
+    "runs": [
+      {
+        "key": "book.energizedpower.page.factory.title",
+        "colour": 11561472
+      },
+      {
+        "text": "\n\n",
+        "colour": 11561472
+      },
+      {
+        "key": "book.energizedpower.page.factory.1",
+        "colour": 2105376
+      }
+    ]
+  },
+  {
+    "pictures": [],
+    "blocks": [],
+    "runs": [
+      {
+        "key": "book.energizedpower.page.small_solar_farm.title",
+        "colour": 11561472
+      },
+      {
+        "text": "\n\n",
+        "colour": 11561472
+      },
+      {
+        "key": "book.energizedpower.page.small_solar_farm.1",
+        "colour": 2105376
+      }
+    ]
+  }
+]

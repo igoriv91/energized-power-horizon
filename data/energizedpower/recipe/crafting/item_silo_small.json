@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "I": "#c:storage_blocks/iron",
+    "S": "energizedpower:item_silo_tiny",
+    "i": "#c:plates/iron"
+  },
+  "pattern": [
+    "IiI",
+    "iSi",
+    "IiI"
+  ],
+  "result": {
+    "id": "energizedpower:item_silo_small"
+  }
+}

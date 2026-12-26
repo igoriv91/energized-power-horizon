@@ -1,0 +1,8 @@
+{
+  "type": "energizedpower:sawmill",
+  "ingredient": "minecraft:spruce_fence",
+  "result": {
+    "id": "minecraft:spruce_planks"
+  },
+  "sawdustAmount": 2
+}

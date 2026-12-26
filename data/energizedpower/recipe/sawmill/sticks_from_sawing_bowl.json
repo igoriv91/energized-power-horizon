@@ -1,0 +1,8 @@
+{
+  "type": "energizedpower:sawmill",
+  "ingredient": "minecraft:bowl",
+  "result": {
+    "id": "minecraft:stick"
+  },
+  "sawdustAmount": 2
+}

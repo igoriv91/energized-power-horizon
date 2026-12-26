@@ -1,0 +1,33 @@
+{
+  "parent": "energizedpower:main/elite/battery_9",
+  "criteria": {
+    "has_the_item": {
+      "conditions": {
+        "items": [
+          {
+            "items": "energizedpower:battery_10"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancements.energizedpower.battery_10.description"
+    },
+    "frame": "challenge",
+    "icon": {
+      "id": "energizedpower:battery_10"
+    },
+    "title": {
+      "translate": "advancements.energizedpower.battery_10.title"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_item"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

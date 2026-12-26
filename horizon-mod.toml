@@ -1,7 +1,7 @@
 id = "energizedpower"
 name = "Energized Power"
-version = "0.1.0"
-description = "Coal engines, solar panels, cables, battery boxes, chargers and an alloy furnace. The first part of a port of JDDev0's Energized Power."
+version = "0.3.0"
+description = "Generators, cables, transformers, machines, fluids, conveyor belts, auto crafters, teleporters and a guide book. A port of JDDev0's Energized Power."
 authors = ["JDDev0 (original mod)", "Igor (Horizon port)"]
 license = "MIT"
 ported_from = { id = "energizedpower", version = "3.0.17+26.4.x-neoforge", license = "MIT", url = "https://github.com/JDDev0/EnergizedPower" }
@@ -12,5 +12,5 @@ side = "both"
 capabilities = ["registries"]
 
 [wasm]
-sha512 = "cfd9d6188b1617a7908a41635cb0e126cd5a97de0b1ba7824a15a5c19a2d0319428c2dfb89e19cec52cc3ac8cf1a1299197390f01e1b51d877f06a8efdd40f0d"
+sha512 = "9a9cfe4c233d815b099a27529d5a5aad7f0bd09910d4e5177fdba8e475c0c66f319ffa6823c50d94cd7b600ece5641c3817585b1778c5f0d7579c1d14dc9e17c"
 toolchain = "1.99.1 58cf8f9c35b355199727627d07ae34a4e2846d67"

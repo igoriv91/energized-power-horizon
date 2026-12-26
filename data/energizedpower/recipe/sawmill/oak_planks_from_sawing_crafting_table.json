@@ -1,0 +1,9 @@
+{
+  "type": "energizedpower:sawmill",
+  "ingredient": "minecraft:crafting_table",
+  "result": {
+    "count": 3,
+    "id": "minecraft:oak_planks"
+  },
+  "sawdustAmount": 2
+}

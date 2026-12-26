@@ -1,0 +1,6 @@
+{
+  "type": "energizedpower:heat_generator",
+  "energy": 15,
+  "ingredient": "minecraft:lava",
+  "sourceFluid": false
+}

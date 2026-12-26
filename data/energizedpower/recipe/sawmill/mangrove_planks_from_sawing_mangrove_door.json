@@ -1,0 +1,8 @@
+{
+  "type": "energizedpower:sawmill",
+  "ingredient": "minecraft:mangrove_door",
+  "result": {
+    "id": "minecraft:mangrove_planks"
+  },
+  "sawdustAmount": 3
+}

@@ -1,0 +1,9 @@
+{
+  "type": "energizedpower:sawmill",
+  "ingredient": "minecraft:oak_chest_boat",
+  "result": {
+    "count": 5,
+    "id": "minecraft:oak_planks"
+  },
+  "sawdustAmount": 7
+}

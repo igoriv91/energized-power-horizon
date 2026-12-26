@@ -1,0 +1,5 @@
+{
+  "type": "energizedpower:thermal_generator",
+  "energy": 50000,
+  "ingredient": "minecraft:lava"
+}

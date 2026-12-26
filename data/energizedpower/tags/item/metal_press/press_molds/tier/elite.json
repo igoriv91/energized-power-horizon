@@ -1,0 +1,16 @@
+{
+  "values": [
+    {
+      "id": "energizedpower:elite_gear_press_mold",
+      "required": false
+    },
+    {
+      "id": "energizedpower:elite_rod_press_mold",
+      "required": false
+    },
+    {
+      "id": "energizedpower:elite_wire_press_mold",
+      "required": false
+    }
+  ]
+}

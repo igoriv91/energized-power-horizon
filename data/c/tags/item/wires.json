@@ -11,6 +11,18 @@
     {
       "id": "#c:wires/gold",
       "required": false
+    },
+    {
+      "id": "#c:wires/energized_copper",
+      "required": false
+    },
+    {
+      "id": "#c:wires/energized_gold",
+      "required": false
+    },
+    {
+      "id": "#c:wires/superconductor",
+      "required": false
     }
   ]
 }

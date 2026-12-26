@@ -1,0 +1,8 @@
+{
+  "type": "energizedpower:sawmill",
+  "ingredient": "minecraft:pale_oak_door",
+  "result": {
+    "id": "minecraft:pale_oak_planks"
+  },
+  "sawdustAmount": 3
+}

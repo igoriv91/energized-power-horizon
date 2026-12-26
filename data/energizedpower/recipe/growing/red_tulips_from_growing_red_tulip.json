@@ -1,0 +1,20 @@
+{
+  "type": "energizedpower:plant_growth_chamber",
+  "fluid": "minecraft:water",
+  "fluidConsumption": 0.0625,
+  "ingredient": "minecraft:red_tulip",
+  "results": [
+    {
+      "percentages": [
+        1.0,
+        1.0,
+        0.33
+      ],
+      "result": {
+        "id": "minecraft:red_tulip"
+      }
+    }
+  ],
+  "soilType": "#energizedpower:flowers",
+  "ticks": 4000
+}

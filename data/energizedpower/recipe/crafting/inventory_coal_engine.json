@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "C": "energizedpower:coal_engine",
+    "I": "#c:plates/iron",
+    "R": "#c:dusts/redstone",
+    "S": "#c:silicon",
+    "c": "#c:plates/copper"
+  },
+  "pattern": [
+    "SIS",
+    "RCR",
+    "cIc"
+  ],
+  "result": {
+    "id": "energizedpower:inventory_coal_engine"
+  }
+}

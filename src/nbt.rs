@@ -19,6 +19,13 @@ pub fn int_or(compound: &Compound, key: &str, fallback: i32) -> i32 {
     }
 }
 
+pub fn text(compound: &Compound, key: &str) -> Option<String> {
+    match field(compound, key) {
+        Some(Tag::String(text)) => Some(text.to_string_lossy()),
+        _ => None,
+    }
+}
+
 pub fn set(compound: &mut Compound, key: &str, number: i32) {
     compound.insert(key.into(), Tag::Int(number));
 }

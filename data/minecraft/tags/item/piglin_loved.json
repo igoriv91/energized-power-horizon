@@ -1,6 +1,10 @@
 {
   "values": [
     {
+      "id": "energizedpower:gold_dust",
+      "required": false
+    },
+    {
       "id": "energizedpower:gold_plate",
       "required": false
     },

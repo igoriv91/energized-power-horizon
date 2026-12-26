@@ -1,0 +1,8 @@
+{
+  "type": "energizedpower:sawmill",
+  "ingredient": "minecraft:bamboo_fence",
+  "result": {
+    "id": "minecraft:bamboo_planks"
+  },
+  "sawdustAmount": 2
+}

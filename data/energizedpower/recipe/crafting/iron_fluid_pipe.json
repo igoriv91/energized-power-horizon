@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "I": "#c:ingots/iron",
+    "i": "#c:plates/iron"
+  },
+  "pattern": [
+    "IiI",
+    "IiI",
+    "IiI"
+  ],
+  "result": {
+    "count": 12,
+    "id": "energizedpower:fluid_pipe"
+  }
+}

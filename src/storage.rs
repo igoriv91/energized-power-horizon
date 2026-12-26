@@ -11,9 +11,11 @@ use crate::{energy, gui, nbt, rules};
 
 pub const CREATIVE: &str = "creative_battery_box";
 /// Each battery box, what it holds and what it moves in a tick.
-pub const BOXES: [(&str, i32, i32); 3] = [
+pub const BOXES: [(&str, i32, i32); 4] = [
     ("battery_box", 65_536, 2_048),
     ("advanced_battery_box", 8_388_608, 262_144),
+    // Not in the documents.
+    ("elite_battery_box", 1_073_741_824, 33_554_432),
     (CREATIVE, i32::MAX, i32::MAX),
 ];
 pub const METER: [f32; 2] = [80.0, 17.0];

@@ -3,10 +3,11 @@
 use std::collections::HashMap;
 use std::sync::{Mutex, PoisonError};
 
-use mod_api::{Host, ItemKey, ItemStack};
+use mod_api::{Host, ITEM_FLUIDS, Identifier, ItemKey, ItemStack};
 
+use crate::energy;
+use crate::modules::{self, Kind};
 use crate::recipes::{self, Side};
-use crate::{alloy, energy};
 
 #[derive(Clone, Copy, Debug, PartialEq, Eq, Hash)]
 pub enum What {
@@ -15,8 +16,19 @@ pub enum What {
     Charge,
     /// Holds energy.
     Cell,
-    /// An ingredient of the alloy furnace.
-    Alloy,
+    /// Goes in this slot of this machine.
+    Input(&'static str, usize),
+    /// An upgrade module.
+    Module(Kind),
+    /// Has this tag.
+    Tag(&'static str),
+    /// Is this item.
+    Is(&'static str),
+    Any,
+    /// Holds a fluid, or could.
+    Vessel,
+    /// Smelts in one of the furnaces.
+    Smelts,
 }
 
 pub fn takes(host: &dyn Host, side: Side, what: What, stack: &ItemStack) -> bool {
@@ -26,9 +38,24 @@ pub fn takes(host: &dyn Host, side: Side, what: What, stack: &ItemStack) -> bool
             .is_some_and(|ticks| ticks > 0),
         What::Cell => energy::is_cell(host, stack),
         What::Charge => {
-            energy::is_cell(host, stack) || recipes::book(host, side).charge(host, stack).is_some()
+            energy::is_cell(host, stack)
+                || recipes::book(host, side).takes(host, recipes::CHARGER, 0, stack)
         }
-        What::Alloy => alloy::is_ingredient(host, side, stack),
+        What::Module(kind) => modules::read(host, stack).is_some_and(|(is, _)| is == kind),
+        What::Tag(tag) => {
+            let tags = host.tags();
+            let tag = Identifier::parse(tag).ok().and_then(|tag| tags.key(&tag));
+            tag.is_some_and(|tag| tags.is_in_tag(stack.item(), tag) == Some(true))
+        }
+        What::Is(id) => stack.item().id(host) == id,
+        What::Any => true,
+        What::Vessel => ITEM_FLUIDS.covers(host, stack.item()),
+        What::Smelts => {
+            let book = recipes::book(host, side);
+            let mut kinds = recipes::FURNACE.iter();
+            kinds.any(|(name, _)| book.takes(host, name, 0, stack))
+        }
+        What::Input(name, slot) => recipes::book(host, side).takes(host, name, slot, stack),
     }
 }
 

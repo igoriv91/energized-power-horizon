@@ -1,0 +1,10 @@
+{
+  "type": "energizedpower:compressor",
+  "ingredient": {
+    "count": 16,
+    "ingredient": "energizedpower:stone_pebble"
+  },
+  "result": {
+    "id": "minecraft:cobblestone"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "parent": "energizedpower:main/elite/elite_solar_cell",
+  "criteria": {
+    "has_the_item": {
+      "conditions": {
+        "items": [
+          {
+            "items": "energizedpower:solar_panel_7"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancements.energizedpower.solar_panel_7.description"
+    },
+    "frame": "challenge",
+    "icon": {
+      "id": "energizedpower:solar_panel_7"
+    },
+    "title": {
+      "translate": "advancements.energizedpower.solar_panel_7.title"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_item"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

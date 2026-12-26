@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "C": "#c:cobblestones/normal",
+    "I": "#c:plates/iron",
+    "L": "energizedpower:item_conveyor_belt_loader",
+    "R": "#c:dusts/redstone"
+  },
+  "pattern": [
+    "CRC",
+    "ILI",
+    "CIC"
+  ],
+  "result": {
+    "id": "energizedpower:item_conveyor_belt_merger"
+  }
+}

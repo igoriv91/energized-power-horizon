@@ -1,0 +1,16 @@
+{
+  "values": [
+    {
+      "id": "#energizedpower:metal_press/press_molds/gear",
+      "required": false
+    },
+    {
+      "id": "#energizedpower:metal_press/press_molds/rod",
+      "required": false
+    },
+    {
+      "id": "#energizedpower:metal_press/press_molds/wire",
+      "required": false
+    }
+  ]
+}

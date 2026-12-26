@@ -1,6 +1,14 @@
 {
   "values": [
     {
+      "id": "energizedpower:creative_fluid_tank",
+      "required": false
+    },
+    {
+      "id": "energizedpower:creative_item_silo",
+      "required": false
+    },
+    {
       "id": "energizedpower:creative_battery_box",
       "required": false
     }

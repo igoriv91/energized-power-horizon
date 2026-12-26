@@ -1,0 +1,12 @@
+{
+  "type": "energizedpower:fluid_transposer",
+  "fluid": {
+    "amount": 1000,
+    "id": "minecraft:water"
+  },
+  "ingredient": "minecraft:pink_concrete_powder",
+  "mode": "FILLING",
+  "result": {
+    "id": "minecraft:pink_concrete"
+  }
+}

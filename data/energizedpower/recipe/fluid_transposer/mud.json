@@ -1,0 +1,12 @@
+{
+  "type": "energizedpower:fluid_transposer",
+  "fluid": {
+    "amount": 250,
+    "id": "minecraft:water"
+  },
+  "ingredient": "minecraft:dirt",
+  "mode": "FILLING",
+  "result": {
+    "id": "minecraft:mud"
+  }
+}

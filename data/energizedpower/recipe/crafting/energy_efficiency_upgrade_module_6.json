@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "C": "#c:plates/copper",
+    "E": "energizedpower:energy_efficiency_upgrade_module_5",
+    "G": "#c:ingots/gold",
+    "R": "energizedpower:reinforced_advanced_upgrade_module"
+  },
+  "pattern": [
+    "CEC",
+    "GRG",
+    "CEC"
+  ],
+  "result": {
+    "id": "energizedpower:energy_efficiency_upgrade_module_6"
+  }
+}

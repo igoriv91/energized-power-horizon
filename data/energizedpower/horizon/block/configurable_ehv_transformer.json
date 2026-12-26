@@ -1,0 +1,59 @@
+{
+  "template": "minecraft:iron_block",
+  "properties": {
+    "hardness": 5.0,
+    "explosion_resistance": 6.0,
+    "sounds": "minecraft:iron_block",
+    "requires_tool": true
+  },
+  "state_properties": {
+    "down": {
+      "type": "enum",
+      "values": [
+        "not_connected",
+        "receive",
+        "extract"
+      ]
+    },
+    "up": {
+      "type": "enum",
+      "values": [
+        "not_connected",
+        "receive",
+        "extract"
+      ]
+    },
+    "north": {
+      "type": "enum",
+      "values": [
+        "not_connected",
+        "receive",
+        "extract"
+      ]
+    },
+    "south": {
+      "type": "enum",
+      "values": [
+        "not_connected",
+        "receive",
+        "extract"
+      ]
+    },
+    "west": {
+      "type": "enum",
+      "values": [
+        "not_connected",
+        "receive",
+        "extract"
+      ]
+    },
+    "east": {
+      "type": "enum",
+      "values": [
+        "not_connected",
+        "receive",
+        "extract"
+      ]
+    }
+  }
+}

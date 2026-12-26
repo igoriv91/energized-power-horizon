@@ -1,0 +1,9 @@
+{
+  "type": "energizedpower:sawmill",
+  "ingredient": "minecraft:barrel",
+  "result": {
+    "count": 6,
+    "id": "minecraft:oak_planks"
+  },
+  "sawdustAmount": 5
+}

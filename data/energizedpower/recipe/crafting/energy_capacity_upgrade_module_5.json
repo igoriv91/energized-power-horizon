@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "C": "#c:plates/copper",
+    "E": "energizedpower:energy_capacity_upgrade_module_4",
+    "R": "energizedpower:reinforced_advanced_upgrade_module",
+    "T": "#c:plates/tin",
+    "c": "#minecraft:coals"
+  },
+  "pattern": [
+    "CTC",
+    "cRc",
+    "CEC"
+  ],
+  "result": {
+    "id": "energizedpower:energy_capacity_upgrade_module_5"
+  }
+}

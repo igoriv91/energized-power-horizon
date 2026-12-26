@@ -1,0 +1,86 @@
+{
+  "template": "minecraft:iron_block",
+  "properties": {
+    "hardness": 2.5,
+    "explosion_resistance": 6.0,
+    "sounds": "minecraft:iron_block",
+    "requires_tool": true,
+    "occludes": false
+  },
+  "state_properties": {
+    "facing": {
+      "type": "enum",
+      "values": [
+        "north_south",
+        "south_north",
+        "west_east",
+        "east_west",
+        "ascending_north_south",
+        "ascending_south_north",
+        "ascending_west_east",
+        "ascending_east_west",
+        "descending_north_south",
+        "descending_south_north",
+        "descending_west_east",
+        "descending_east_west"
+      ]
+    }
+  },
+  "shapes": {
+    "properties": [
+      "facing"
+    ],
+    "default": [
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.5,
+        1.0
+      ]
+    ],
+    "values": {
+      "north_south": [
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0625,
+          1.0
+        ]
+      ],
+      "south_north": [
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0625,
+          1.0
+        ]
+      ],
+      "west_east": [
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0625,
+          1.0
+        ]
+      ],
+      "east_west": [
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0625,
+          1.0
+        ]
+      ]
+    }
+  }
+}

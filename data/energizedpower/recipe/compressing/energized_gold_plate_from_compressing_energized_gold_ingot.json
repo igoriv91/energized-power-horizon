@@ -1,0 +1,9 @@
+{
+  "type": "energizedpower:compressor",
+  "ingredient": {
+    "ingredient": "#c:ingots/energized_gold"
+  },
+  "result": {
+    "id": "energizedpower:energized_gold_plate"
+  }
+}

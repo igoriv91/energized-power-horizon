@@ -1,0 +1,20 @@
+{
+  "values": [
+    {
+      "id": "energizedpower:item_conveyor_belt",
+      "required": false
+    },
+    {
+      "id": "energizedpower:fast_item_conveyor_belt",
+      "required": false
+    },
+    {
+      "id": "energizedpower:express_item_conveyor_belt",
+      "required": false
+    },
+    {
+      "id": "energizedpower:turbo_item_conveyor_belt",
+      "required": false
+    }
+  ]
+}

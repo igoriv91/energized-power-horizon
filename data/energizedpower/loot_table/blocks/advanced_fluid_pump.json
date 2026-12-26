@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:block",
+  "pools": [
+    {
+      "condition": {
+        "type": "minecraft:survives_explosion"
+      },
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "energizedpower:advanced_fluid_pump"
+        }
+      ],
+      "rolls": 1
+    }
+  ],
+  "random_sequence": "energizedpower:blocks/advanced_fluid_pump"
+}

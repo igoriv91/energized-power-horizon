@@ -2,6 +2,8 @@
 
 Digits are shades from 0, the darkest, to 7, the lightest; a dot is clear.
 """
+import itertools
+
 from PIL import Image
 
 INGOT = """
@@ -75,6 +77,66 @@ SPOTS = """
 .35642..2674....
 ..243...35653...
 .........242....
+"""
+DUST = """
+................
+................
+................
+................
+................
+.......54.......
+.....365743.....
+....24756453....
+...3564376542...
+...25475354531..
+..245364735432..
+.23543546453421.
+.13324324334210.
+..011211212100..
+................
+................
+"""
+ROD = """
+................
+............77..
+...........7651.
+..........7652..
+.........7651...
+........7651....
+.......7651.....
+......7651......
+.....6651.......
+....6651........
+...6551.........
+..6540..........
+..540...........
+...0............
+................
+................
+"""
+# A small pile, to lay on a machine's front.
+HEAP = """
+....56....
+..365743..
+.24756453.
+2354635421
+0112112110
+"""
+# A pointing trowel: the head in metal, then its wooden grip.
+TROWEL = """
+...6...
+..675..
+..675..
+.67654.
+.67654.
+.67654.
+..222..
+...2...
+"""
+GRIP = """
+.42.
+.42.
+.31.
 """
 # A flame of three tongues, 14 by 14.
 FLAME = """
@@ -271,4 +333,402 @@ def shape(text, colour, back):
         for x, shade in enumerate(line):
             if shade != ".":
                 image.putpixel((x, y), colour)
+    return image
+
+
+def flecks(shades):
+    """Pressed shavings: short strokes lying every way."""
+    pattern = [3 + (x * 7 + y * 5 + x * y) % 2 for y in range(16) for x in range(16)]
+    for nth in range(26):
+        x, y, long = nth * 7 % 16, nth * 11 % 16, 2 + nth % 3
+        for step in range(long):
+            at = ((x + step) % 16, y) if nth % 2 else (x, (y + step) % 16)
+            pattern[at[1] * 16 + at[0]] = (6, 1, 5, 2, 7)[nth % 5]
+    return panel(shades, pattern)
+
+
+STONE = [(96, 96, 98), (112, 112, 114), (128, 128, 130), (142, 142, 144), (156, 156, 158), (168, 168, 170), (180, 180, 182), (194, 194, 196)]
+CLAY = [(92, 98, 116), (112, 118, 136), (130, 136, 154), (146, 152, 170), (158, 164, 180), (170, 176, 192), (182, 188, 202), (196, 202, 214)]
+WOOD = [(60, 40, 20), (80, 54, 28), (100, 70, 38), (122, 88, 50), (142, 104, 62)]
+
+
+def slab(image, top):
+    """Dressed stone from row `top` down."""
+    for y in range(top, 16):
+        for x in range(16):
+            edge = 7 if y == top else 1 if y == 15 else 5 if (x * 3 + y * 7) % 13 else 4
+            image.putpixel((x, y), (*STONE[edge], 255))
+    return image
+
+
+def ring(image, shades):
+    """A square plate with a round mark pressed into it."""
+    for y in range(4, 12):
+        for x in range(4, 12):
+            far = (x - 7.5) ** 2 + (y - 7.5) ** 2
+            shade = 1 if 5 < far < 11 else 7 if x == 4 or y == 4 else 2 if x == 11 or y == 11 else 5
+            image.putpixel((x, y), (*shades[shade], 255))
+    return image
+
+
+def over(image, text, shades, at):
+    drawn = draw(text, [(*shade[:3], 255) for shade in shades])
+    image.paste(drawn, at, drawn)
+    return image
+
+
+def page(width, height):
+    """A sheet of paper on a leather cover, for the guide book."""
+    leather = [(70, 36, 24), (92, 48, 32), (112, 60, 40)]
+    paper = [(236, 226, 200), (242, 233, 210), (246, 239, 220)]
+    image = Image.new("RGBA", (width, height))
+    for y in range(height):
+        for x in range(width):
+            edge = min(x, y, width - 1 - x, height - 1 - y)
+            corner = min(x, width - 1 - x) + min(y, height - 1 - y)
+            grain = (x * 7 + y * 13 + (x * y) % 11) % 23
+            if corner < 3:
+                continue
+            if edge < 6:
+                colour = leather[0 if edge in (0, 5) else 2 if edge == 2 else 1]
+            elif edge < 8:
+                colour = (208, 194, 160)
+            else:
+                colour = paper[0 if grain == 0 else 1 if grain < 6 else 2]
+            image.putpixel((x, y), (*colour, 255))
+    for y in range(12, height - 12, 8):
+        for step in range(4):
+            image.putpixel((10, y + step), (160, 60, 44, 255))
+    return image
+
+
+def electrician():
+    """The clothes of the electrician over the villager's: a yellow hard hat, and overalls with a belt."""
+    image = Image.new("RGBA", (64, 64))
+    hat = [(214, 160, 20), (232, 180, 36), (246, 200, 62)]
+    blue = [(38, 56, 92), (46, 68, 110), (56, 80, 126)]
+
+    def cloth(left, top, right, bottom, shades, seed):
+        for y in range(top, bottom):
+            for x in range(left, right):
+                shade = shades[(x * 5 + y * 3 + seed + (x * y) % 4) % 3]
+                image.putpixel((x, y), (*shade, 255))
+
+    # The hat layer of the head: its top, and the upper rows round it.
+    cloth(40, 0, 48, 8, hat, 0)
+    cloth(32, 8, 64, 11, hat, 1)
+    for x in range(32, 64):
+        image.putpixel((x, 11), (176, 126, 12, 255))
+    for x in (43, 44):
+        for y in range(8):
+            image.putpixel((x, y), (255, 224, 120, 255))
+    # The body: 8 wide, 12 high, 6 deep, from (16, 20). Overalls from the chest down.
+    cloth(16, 31, 44, 38, blue, 2)
+    cloth(23, 28, 29, 31, blue, 1)
+    for x in (23, 28, 37, 42):
+        for y in range(26, 31):
+            image.putpixel((x, y), (*blue[0], 255))
+    for x in range(16, 44):
+        image.putpixel((x, 33), (74, 50, 28, 255))
+        image.putpixel((x, 34), (94, 64, 36, 255))
+    for x, colour in ((19, (200, 60, 40)), (25, (222, 190, 70)), (26, (222, 190, 70)), (31, (170, 174, 182))):
+        for y in (33, 34, 35):
+            image.putpixel((x, y), (*colour, 255))
+    return image
+
+
+def mold_maker(side):
+    if side == "bottom":
+        return ring(slab(Image.new("RGBA", (16, 16)), 0), STONE)
+    if side == "top":
+        return ring(wall(), CLAY)
+    image = slab(wall(), 9)
+    for x, metal in ((1, IRON), (8, CLAY if side == "front" else IRON)):
+        over(over(image, TROWEL, metal, (x, 5)), GRIP, WOOD, (x + 1, 2))
+    return image
+
+
+def mold(path, flat, rod):
+    """A mold plate: `flat` is one of the same shape with an even ground, which is where this one gets a new one."""
+    image, even = first(path), first(flat)
+    ground = even.getpixel((0, 0))
+    back = [at for at in itertools.product(range(16), repeat=2) if even.getpixel(at) == ground]
+    colours = sorted((image.getpixel(at) for at in back), key=luminance)
+    middle = colours[len(colours) // 2][:3]
+    marks = sorted((image.getpixel(at) for at in itertools.product(range(16), repeat=2) if at not in back), key=luminance)
+    for x, y in itertools.product(range(16), repeat=2) if rod else back:
+        step = 10 if 0 in (x, y) else -14 if 15 in (x, y) else -5 if (x * 5 + y * 3) % 7 == 0 else 0
+        image.putpixel((x, y), (*(max(0, min(255, c + step)) for c in middle), 255))
+    if rod:
+        shades = [marks[(len(marks) - 1) * at // 7] for at in range(8)]
+        # Pressed in: the light falls on the far edge.
+        over(image, ROD, shades[::-1], (0, 0))
+    image.save(path)
+
+
+LIGHT = [(118, 120, 124), (150, 152, 156), (182, 184, 187), (200, 202, 204), (212, 213, 215), (221, 222, 223), (230, 231, 232), (242, 242, 243)]
+DARK = [(38, 38, 41), (52, 52, 55), (66, 66, 70), (80, 80, 84), (94, 94, 98), (108, 108, 112), (122, 122, 126), (138, 138, 142)]
+GREY = [(58, 58, 60), (76, 76, 79), (98, 98, 101), (114, 114, 117), (128, 128, 131), (142, 142, 145), (156, 156, 159), (172, 172, 175)]
+AZURE = [(8, 40, 66), (10, 56, 90), (12, 72, 116), (14, 86, 136), (18, 98, 152), (28, 112, 168), (48, 130, 184), (80, 154, 204)]
+MAGENTA = [(74, 0, 74), (110, 0, 110), (146, 0, 146), (178, 0, 178), (204, 0, 204), (226, 10, 226), (242, 50, 242), (255, 110, 255)]
+
+
+def sheet(shades):
+    """A rolled metal sheet: a bright rim above and left, a dark one below and right, and a soft sheen."""
+    pattern = []
+    for y in range(16):
+        for x in range(16):
+            if y == 15 or x == 15:
+                shade = 1 if x + y > 15 else 2
+            elif y == 0 or x == 0:
+                shade = 6
+            else:
+                shade = {0: 6, 1: 6, 5: 4, 6: 3, 7: 4}.get((x + 2 * y) % 12, 5)
+            pattern.append(shade)
+    return panel(shades, pattern)
+
+
+def blocks(shades):
+    """Blocks of cut stone, two to a course, laid over the joints of the course below."""
+    pattern = []
+    for y in range(16):
+        for x in range(16):
+            along, up = (x + (y // 4) * 4) % 8, y % 4
+            shade = 1 if up == 3 or along == 7 else 5 if up == 0 or along == 0 else 4
+            if shade == 4 and (x * 7 + y * 3 + x * y) % 5 == 0:
+                shade = 3
+            pattern.append(shade)
+    return panel(shades, pattern)
+
+
+def casing(shades):
+    """The side of a machine: stone above, a metal skirt below, framed."""
+    image = blocks(shades)
+    skirt = [6, 5, 5, 4, 5, 4, 3, 1]
+    for y in range(8, 16):
+        for x in range(16):
+            image.putpixel((x, y), (*LIGHT[skirt[y - 8] - (1 if (x + y) % 9 == 0 else 0)], 255))
+    for at in range(16):
+        image.putpixel((at, 0), (*shades[1], 255))
+        for x in (0, 15):
+            image.putpixel((x, at), (*(shades if at < 8 else DARK)[2 if x == 0 else 1], 255))
+    return image
+
+
+def lid(shades):
+    image = blocks(shades)
+    for at, side in itertools.product(range(16), (0, 15)):
+        for place in ((at, side), (side, at)):
+            image.putpixel(place, (*shades[2 if side == 0 else 1], 255))
+    return image
+
+
+def staves():
+    """Upright planks held by two iron hoops."""
+    image = Image.new("RGBA", (16, 16))
+    for y in range(16):
+        for x in range(16):
+            along = x % 4
+            shade = 0 if along == 3 else 4 if along == 0 else 3 if (x * 5 + y * 3) % 7 else 2
+            image.putpixel((x, y), (*WOOD[shade], 255))
+            if y in (2, 3, 12, 13):
+                image.putpixel((x, y), (*DARK[(3 if y in (2, 12) else 1) + (2 if x % 5 == 2 and y in (2, 12) else 0)], 255))
+    return image
+
+
+GROUNDS = {"sheet": lambda: sheet(LIGHT), "casing": lambda: casing(GREY), "lid": lambda: lid(GREY), "bricks": wall,
+           "staves": staves, "turbo": lambda: casing(AZURE)}
+
+
+def reground(path, frames):
+    """Lays this port's own ground where a picture has Minecraft's. `frames` tells the places, frame by frame."""
+    image = Image.open(path).convert("RGBA")
+    for nth, places in enumerate(frames):
+        for kind, bits in places.items():
+            ground, bits = GROUNDS[kind](), int(bits, 16)
+            if kind == "turbo" and bits.bit_count() < 100:
+                # Only a corner of it shows: there it goes on in the picture's own colour.
+                rest = [image.getpixel((at % 16, nth * 16 + at // 16)) for at in range(256) if not bits >> (255 - at) & 1]
+                rest = [colour for colour in rest if colour[2] > colour[0] + 40]
+                ground = Image.new("RGBA", (16, 16), max(set(rest), key=rest.count))
+            for at in range(256):
+                if bits >> (255 - at) & 1:
+                    image.putpixel((at % 16, nth * 16 + at // 16), ground.getpixel((at % 16, at // 16)))
+    return image
+
+
+def crafter(shades, side):
+    """The housing of an auto crafter: a plate with a frame, and on it what the side is for."""
+    image = panel(shades, [1 if min(x, y, 15 - x, 15 - y) == 0 else 5 if min(x, y) == 1 else 2 if max(x, y) == 14
+                           else 4 if (x * 5 + y * 3) % 7 else 3 for y in range(16) for x in range(16)])
+
+    def put(x, y, colour):
+        image.putpixel((x, y), (*colour, 255))
+
+    if side == "top":
+        # Nine cells under a steel rim.
+        for y in range(3, 13):
+            for x in range(3, 13):
+                line = x in (3, 6, 9, 12) or y in (3, 6, 9, 12)
+                put(x, y, IRON[5 if x == 3 or y == 3 else 3] if line else (30, 30, 34) if (x + y) % 2 else (42, 42, 47))
+    elif side == "bottom":
+        for x, y in itertools.product((3, 12), repeat=2):
+            put(x, y, IRON[6])
+        for y in range(5, 11):
+            for x in range(5, 11):
+                put(x, y, shades[1] if x in (5, 10) or y in (5, 10) else shades[2])
+    elif side == "front":
+        # A window with a hammer's head at work on an ingot.
+        for y in range(3, 13):
+            for x in range(3, 13):
+                rim = x in (3, 12) or y in (3, 12)
+                put(x, y, IRON[5 if x == 3 or y == 3 else 2] if rim else (24, 24, 28))
+        for x, y in itertools.product((7, 8), range(4, 7)):
+            put(x, y, IRON[4 if x == 7 else 2])
+        for x, y in itertools.product(range(6, 10), (7, 8)):
+            put(x, y, IRON[7 if y == 7 else 4])
+        for x in range(5, 11):
+            put(x, 11, WOOD[2])
+        for x in range(6, 10):
+            put(x, 10, (232, 176, 60) if x < 9 else (180, 124, 30))
+    else:
+        # Slits for air; the side has a dial besides.
+        for y in (4, 6, 8, 10, 12) if side == "back" else (9, 11):
+            for x in range(4, 12):
+                put(x, y, (28, 28, 32))
+                put(x, y + 1, shades[6]) if y < 12 else None
+        if side == "side":
+            for x, y in itertools.product(range(5, 11), range(3, 8)):
+                if (x, y) not in ((5, 3), (10, 3), (5, 7), (10, 7)):
+                    put(x, y, (226, 226, 220) if x not in (5, 10) and y not in (3, 7) else IRON[2])
+            put(7, 5, (190, 40, 30))
+            put(8, 4, (190, 40, 30))
+    return image
+
+
+BOOK = """
+................
+..0000000000....
+.077666666650...
+.0744444444350..
+.0744444444350..
+.0744444444350..
+.0744444444350..
+.0744444444350..
+.0744444444350..
+.0744444444350..
+.0744444444350..
+.0733333333350..
+.0799999999950..
+.0788888888850..
+..00000000000...
+................
+"""
+BOLT = """
+....##
+...##.
+..##..
+.####.
+...##.
+..##..
+.##...
+"""
+
+
+def cart(box, stripe):
+    """A battery box in a cart, seen from the front."""
+    image = Image.new("RGBA", (16, 16))
+
+    def put(x, y, colour):
+        image.putpixel((x, y), (*colour[:3], 255))
+
+    for y in range(2, 9):
+        for x in range(3, 13):
+            edge = x in (3, 12) or y == 2
+            put(x, y, box[1] if edge else box[6 if y == 3 else 5 if (x + y) % 4 else 4])
+    for x in range(4, 12):
+        put(x, 6, stripe)
+    for x in (5, 6, 9, 10):
+        put(x, 4, (96, 214, 232))
+    for y in range(7, 13):
+        for x in range(1 + (y > 11), 15 - (y > 11)):
+            if y == 7 and 2 < x < 13:
+                continue
+            shade = 1 if y == 12 or x in (1, 14) else 6 if y in (7, 8) else 4 if (x * 3 + y) % 5 else 3
+            put(x, y, IRON[shade])
+    for left in (3, 10):
+        for x, y in itertools.product(range(left, left + 3), (12, 13, 14)):
+            if (x, y) != (left, 14) and (x, y) != (left + 2, 14):
+                put(x, y, IRON[5] if (x, y) == (left + 1, 13) else IRON[0])
+    return image
+
+
+def book():
+    """A guide book from the front: a leather cover with a bolt, and its pages below."""
+    leather = [(58, 26, 14), (96, 44, 24), (120, 56, 30), (146, 70, 38), (172, 84, 46), (110, 50, 28), (196, 104, 60),
+               (214, 126, 80), (206, 198, 178), (238, 232, 214)]
+    image = draw(BOOK, [(*colour, 255) for colour in leather])
+    bolt = draw(BOLT, (250, 214, 60, 255))
+    image.paste(bolt, (4, 4), bolt)
+    return image
+
+
+def matrix():
+    """A cut stone in a frame of purple glass, for the link of a teleporter."""
+    glass = [(52, 26, 84), (86, 48, 132), (122, 78, 176), (158, 112, 210), (196, 158, 236), (228, 206, 250)]
+    image = Image.new("RGBA", (16, 16))
+    for y in range(16):
+        for x in range(16):
+            far = max(abs(x - 7.5), abs(y - 7.5), (abs(x - 7.5) + abs(y - 7.5)) * 0.72)
+            if far > 6.6:
+                continue
+            lit = (15 - x - y) / 6
+            if far > 5.6:
+                colour = glass[0]
+            elif far > 3.6:
+                colour = glass[max(1, min(5, round(3 + lit)))]
+            elif far > 2.7:
+                colour = glass[0]
+            else:
+                colour = [(24, 120, 84), (40, 176, 120), (120, 232, 176)][max(0, min(2, round(1 + lit)))]
+            image.putpixel((x, y), (*colour, 255))
+    for x, y in itertools.product((7, 8), repeat=2):
+        image.putpixel((x, y), (214, 44, 40, 255))
+    return image
+
+
+def fertilizer(shades, specks):
+    """A heap of powder with specks of what is in it."""
+    image = draw(DUST, shades)
+    solid = [(x, y) for y in range(16) for x in range(16) if image.getpixel((x, y))[3]]
+    for nth, at in enumerate(solid[5::7]):
+        image.putpixel(at, (*specks[nth % len(specks)], 255))
+    return image
+
+
+def emptied(sheet):
+    """Takes the pictures of items out of the slots of a screen."""
+    dark, inside, light = 55, 139, 255
+    grey = sheet.convert("L").load()
+    for y, x in itertools.product(range(1, 80), range(1, 170)):
+        if any(grey[x + step, y - 1] != dark for step in range(16)) or any(grey[x - 1, y + step] != dark for step in range(16)):
+            continue
+        side = next((side for side in range(16, 27) if grey[x + side, y] == light and grey[x, y + side] == light), None)
+        if side:
+            sheet.paste((inside, inside, inside, 255), (x, y, x + side, y + side))
+    return sheet
+
+
+def xp_bar(filled):
+    """A bar for experience, 162 by 5, in nine parts of eighteen."""
+    image = Image.new("RGBA", (162, 5))
+    shades = [(24, 44, 14), (84, 140, 32), (142, 208, 56), (186, 240, 104)] if filled else \
+        [(20, 22, 20), (40, 46, 40), (52, 60, 52), (64, 74, 64)]
+    for y in range(5):
+        for x in range(162):
+            if x in (0, 161) and y in (0, 4):
+                continue
+            edge = y in (0, 4) or x in (0, 161)
+            shade = 0 if edge else 1 if x % 18 == 17 or y == 3 else 3 if y == 1 else 2
+            image.putpixel((x, y), (*shades[shade], 255))
     return image

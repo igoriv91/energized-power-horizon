@@ -1,0 +1,20 @@
+{
+  "values": [
+    {
+      "id": "energizedpower:wire_press_mold",
+      "required": false
+    },
+    {
+      "id": "energizedpower:hardened_wire_press_mold",
+      "required": false
+    },
+    {
+      "id": "energizedpower:advanced_wire_press_mold",
+      "required": false
+    },
+    {
+      "id": "energizedpower:elite_wire_press_mold",
+      "required": false
+    }
+  ]
+}

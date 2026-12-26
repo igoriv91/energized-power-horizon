@@ -1,0 +1,8 @@
+{
+  "type": "energizedpower:sawmill",
+  "ingredient": "#c:rods/wooden",
+  "result": {
+    "id": "energizedpower:sawdust"
+  },
+  "sawdustAmount": 0
+}

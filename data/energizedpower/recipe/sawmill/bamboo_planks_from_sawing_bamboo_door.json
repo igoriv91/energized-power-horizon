@@ -1,0 +1,8 @@
+{
+  "type": "energizedpower:sawmill",
+  "ingredient": "minecraft:bamboo_door",
+  "result": {
+    "id": "minecraft:bamboo_planks"
+  },
+  "sawdustAmount": 3
+}

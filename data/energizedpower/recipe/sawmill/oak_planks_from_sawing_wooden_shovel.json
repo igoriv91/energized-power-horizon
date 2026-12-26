@@ -1,0 +1,8 @@
+{
+  "type": "energizedpower:sawmill",
+  "ingredient": "minecraft:wooden_shovel",
+  "result": {
+    "id": "minecraft:oak_planks"
+  },
+  "sawdustAmount": 2
+}

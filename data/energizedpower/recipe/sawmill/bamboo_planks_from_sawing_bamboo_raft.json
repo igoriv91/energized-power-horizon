@@ -1,0 +1,9 @@
+{
+  "type": "energizedpower:sawmill",
+  "ingredient": "minecraft:bamboo_raft",
+  "result": {
+    "count": 4,
+    "id": "minecraft:bamboo_planks"
+  },
+  "sawdustAmount": 3
+}

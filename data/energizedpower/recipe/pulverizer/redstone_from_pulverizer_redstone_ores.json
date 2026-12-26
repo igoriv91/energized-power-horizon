@@ -1,0 +1,32 @@
+{
+  "type": "energizedpower:pulverizer",
+  "ingredient": "#c:ores/redstone",
+  "result": {
+    "percentages": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      0.67,
+      0.33,
+      0.33,
+      0.17
+    ],
+    "percentagesAdvanced": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      0.67,
+      0.67,
+      0.33,
+      0.33,
+      0.17
+    ],
+    "result": {
+      "id": "minecraft:redstone"
+    }
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "parent": "energizedpower:main/basics/tin_cable",
+  "criteria": {
+    "has_the_item": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "energizedpower:lv_transformer_1_to_n",
+              "energizedpower:lv_transformer_3_to_3",
+              "energizedpower:lv_transformer_n_to_1",
+              "energizedpower:configurable_lv_transformer"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancements.energizedpower.lv_transformers.description"
+    },
+    "icon": {
+      "id": "energizedpower:lv_transformer_1_to_n"
+    },
+    "title": {
+      "translate": "advancements.energizedpower.lv_transformers.title"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_item"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

@@ -1,0 +1,11 @@
+{
+  "type": "energizedpower:crusher",
+  "ingredient": [
+    "minecraft:smooth_red_sandstone",
+    "minecraft:cut_red_sandstone",
+    "minecraft:chiseled_red_sandstone"
+  ],
+  "result": {
+    "id": "minecraft:red_sand"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "type": "energizedpower:sawmill",
+  "ingredient": "minecraft:acacia_fence",
+  "result": {
+    "id": "minecraft:acacia_planks"
+  },
+  "sawdustAmount": 2
+}

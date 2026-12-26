@@ -1,0 +1,12 @@
+{
+  "type": "energizedpower:sawmill",
+  "ingredient": "minecraft:bookshelf",
+  "result": {
+    "count": 6,
+    "id": "minecraft:oak_planks"
+  },
+  "secondaryResult": {
+    "count": 3,
+    "id": "minecraft:book"
+  }
+}

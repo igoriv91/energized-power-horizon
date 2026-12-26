@@ -1,0 +1,12 @@
+{
+  "values": [
+    {
+      "id": "energizedpower:gear",
+      "required": false
+    },
+    {
+      "id": "energizedpower:factory",
+      "required": false
+    }
+  ]
+}

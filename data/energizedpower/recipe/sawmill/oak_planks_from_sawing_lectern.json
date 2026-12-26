@@ -1,0 +1,12 @@
+{
+  "type": "energizedpower:sawmill",
+  "ingredient": "minecraft:lectern",
+  "result": {
+    "count": 8,
+    "id": "minecraft:oak_planks"
+  },
+  "secondaryResult": {
+    "count": 3,
+    "id": "minecraft:book"
+  }
+}

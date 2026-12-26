@@ -1,0 +1,12 @@
+{
+  "values": [
+    {
+      "id": "#c:rods/iron",
+      "required": false
+    },
+    {
+      "id": "#c:rods/steel",
+      "required": false
+    }
+  ]
+}

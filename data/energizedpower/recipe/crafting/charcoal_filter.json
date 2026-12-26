@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "C": "#c:dusts/charcoal",
+    "I": "#c:plates/iron",
+    "P": "minecraft:paper"
+  },
+  "pattern": [
+    "PCP",
+    "CIC",
+    "PCP"
+  ],
+  "result": {
+    "id": "energizedpower:charcoal_filter"
+  }
+}

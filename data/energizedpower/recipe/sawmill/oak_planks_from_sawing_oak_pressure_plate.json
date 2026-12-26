@@ -1,0 +1,8 @@
+{
+  "type": "energizedpower:sawmill",
+  "ingredient": "minecraft:oak_pressure_plate",
+  "result": {
+    "id": "minecraft:oak_planks"
+  },
+  "sawdustAmount": 2
+}

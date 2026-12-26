@@ -17,7 +17,19 @@
       "required": false
     },
     {
+      "id": "#c:ingots/crystallized_alloy",
+      "required": false
+    },
+    {
       "id": "#c:ingots/energized_copper",
+      "required": false
+    },
+    {
+      "id": "#c:ingots/energized_gold",
+      "required": false
+    },
+    {
+      "id": "#c:ingots/energized_alloy",
       "required": false
     }
   ]

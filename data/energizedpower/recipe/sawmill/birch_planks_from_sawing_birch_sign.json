@@ -1,0 +1,9 @@
+{
+  "type": "energizedpower:sawmill",
+  "ingredient": "minecraft:birch_sign",
+  "result": {
+    "count": 2,
+    "id": "minecraft:birch_planks"
+  },
+  "sawdustAmount": 1
+}
