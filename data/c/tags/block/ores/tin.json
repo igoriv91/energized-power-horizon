@@ -1,0 +1,12 @@
+{
+  "values": [
+    {
+      "id": "energizedpower:tin_ore",
+      "required": false
+    },
+    {
+      "id": "energizedpower:deepslate_tin_ore",
+      "required": false
+    }
+  ]
+}

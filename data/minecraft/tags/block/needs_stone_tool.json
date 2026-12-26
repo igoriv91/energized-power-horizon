@@ -1,0 +1,84 @@
+{
+  "values": [
+    {
+      "id": "energizedpower:silicon_block",
+      "required": false
+    },
+    {
+      "id": "energizedpower:tin_block",
+      "required": false
+    },
+    {
+      "id": "energizedpower:steel_block",
+      "required": false
+    },
+    {
+      "id": "energizedpower:advanced_alloy_block",
+      "required": false
+    },
+    {
+      "id": "energizedpower:tin_ore",
+      "required": false
+    },
+    {
+      "id": "energizedpower:deepslate_tin_ore",
+      "required": false
+    },
+    {
+      "id": "energizedpower:raw_tin_block",
+      "required": false
+    },
+    {
+      "id": "energizedpower:charger",
+      "required": false
+    },
+    {
+      "id": "energizedpower:uncharger",
+      "required": false
+    },
+    {
+      "id": "energizedpower:solar_panel_1",
+      "required": false
+    },
+    {
+      "id": "energizedpower:solar_panel_2",
+      "required": false
+    },
+    {
+      "id": "energizedpower:solar_panel_3",
+      "required": false
+    },
+    {
+      "id": "energizedpower:solar_panel_4",
+      "required": false
+    },
+    {
+      "id": "energizedpower:solar_panel_5",
+      "required": false
+    },
+    {
+      "id": "energizedpower:solar_panel_6",
+      "required": false
+    },
+    {
+      "id": "energizedpower:solar_panel_7",
+      "required": false
+    },
+    {
+      "id": "energizedpower:coal_engine",
+      "required": false
+    },
+    {
+      "id": "energizedpower:battery_box",
+      "required": false
+    },
+    {
+      "id": "energizedpower:advanced_battery_box",
+      "required": false
+    },
+    {
+      "id": "energizedpower:basic_machine_frame",
+      "required": false
+    }
+  ]
+}

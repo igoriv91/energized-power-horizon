@@ -1,0 +1,12 @@
+{
+  "values": [
+    {
+      "id": "#c:tools/hammers",
+      "required": false
+    },
+    {
+      "id": "#c:tools/cutters",
+      "required": false
+    }
+  ]
+}

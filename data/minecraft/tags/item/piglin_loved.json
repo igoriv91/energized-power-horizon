@@ -1,0 +1,12 @@
+{
+  "values": [
+    {
+      "id": "energizedpower:gold_plate",
+      "required": false
+    },
+    {
+      "id": "energizedpower:golden_hammer",
+      "required": false
+    }
+  ]
+}

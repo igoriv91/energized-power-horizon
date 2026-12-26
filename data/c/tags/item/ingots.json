@@ -1,0 +1,24 @@
+{
+  "values": [
+    {
+      "id": "#c:ingots/tin",
+      "required": false
+    },
+    {
+      "id": "#c:ingots/steel",
+      "required": false
+    },
+    {
+      "id": "#c:ingots/redstone_alloy",
+      "required": false
+    },
+    {
+      "id": "#c:ingots/advanced_alloy",
+      "required": false
+    },
+    {
+      "id": "#c:ingots/energized_copper",
+      "required": false
+    }
+  ]
+}

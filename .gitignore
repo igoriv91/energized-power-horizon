@@ -1,0 +1,5 @@
+/target/
+/.horizon/
+/mod.wasm
+/CLAUDE.md
+__pycache__/

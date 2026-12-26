@@ -1,0 +1,24 @@
+{
+  "values": [
+    {
+      "id": "#c:storage_blocks/silicon",
+      "required": false
+    },
+    {
+      "id": "#c:storage_blocks/raw_tin",
+      "required": false
+    },
+    {
+      "id": "#c:storage_blocks/tin",
+      "required": false
+    },
+    {
+      "id": "#c:storage_blocks/steel",
+      "required": false
+    },
+    {
+      "id": "#c:storage_blocks/advanced_alloy",
+      "required": false
+    }
+  ]
+}

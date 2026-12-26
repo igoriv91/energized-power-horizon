@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "C": "#c:wires/copper",
+    "I": "#c:plates/iron",
+    "R": "#c:dusts/redstone",
+    "S": "#c:silicon"
+  },
+  "pattern": [
+    "RCR",
+    "CIC",
+    "SCS"
+  ],
+  "result": {
+    "id": "energizedpower:basic_circuit"
+  }
+}

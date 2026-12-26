@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "C": "#c:ingots/copper",
+    "Q": "#c:gems/quartz",
+    "S": "#c:silicon",
+    "T": "#c:ingots/tin"
+  },
+  "pattern": [
+    " C ",
+    "SQS",
+    " T "
+  ],
+  "result": {
+    "id": "energizedpower:basic_solar_cell"
+  }
+}

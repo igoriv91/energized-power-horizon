@@ -1,0 +1,32 @@
+{
+  "values": [
+    {
+      "id": "energizedpower:wooden_hammer",
+      "required": false
+    },
+    {
+      "id": "energizedpower:stone_hammer",
+      "required": false
+    },
+    {
+      "id": "energizedpower:copper_hammer",
+      "required": false
+    },
+    {
+      "id": "energizedpower:iron_hammer",
+      "required": false
+    },
+    {
+      "id": "energizedpower:golden_hammer",
+      "required": false
+    },
+    {
+      "id": "energizedpower:diamond_hammer",
+      "required": false
+    },
+    {
+      "id": "energizedpower:netherite_hammer",
+      "required": false
+    }
+  ]
+}

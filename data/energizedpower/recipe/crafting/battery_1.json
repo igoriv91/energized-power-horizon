@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "C": "#c:plates/copper",
+    "R": "#c:dusts/redstone",
+    "T": "#c:nuggets/tin",
+    "c": "#minecraft:coals"
+  },
+  "pattern": [
+    "T T",
+    "CRC",
+    "CcC"
+  ],
+  "result": {
+    "id": "energizedpower:battery_1"
+  }
+}

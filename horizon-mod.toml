@@ -1,0 +1,16 @@
+id = "energizedpower"
+name = "Energized Power"
+version = "0.1.0"
+description = "Coal engines, solar panels, cables, battery boxes, chargers and an alloy furnace. The first part of a port of JDDev0's Energized Power."
+authors = ["JDDev0 (original mod)", "Igor (Horizon port)"]
+license = "MIT"
+ported_from = { id = "energizedpower", version = "3.0.17+26.4.x-neoforge", license = "MIT", url = "https://github.com/JDDev0/EnergizedPower" }
+# A wasm mod: Rust in src/, built to mod.wasm by `cargo horizon-mod build --wasm` against the SDK build Cargo.toml pins, beside data/ and assets/.
+api = "0.2"
+side = "both"
+# registries: "May add blocks, items, mob effects and entity types to your worlds".
+capabilities = ["registries"]
+
+[wasm]
+sha512 = "cfd9d6188b1617a7908a41635cb0e126cd5a97de0b1ba7824a15a5c19a2d0319428c2dfb89e19cec52cc3ac8cf1a1299197390f01e1b51d877f06a8efdd40f0d"
+toolchain = "1.99.1 58cf8f9c35b355199727627d07ae34a4e2846d67"

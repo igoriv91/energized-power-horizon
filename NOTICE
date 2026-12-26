@@ -1,0 +1,13 @@
+Energized Power for Horizon is a port of Energized Power 3.0.17+26.4.x-neoforge to Horizon.
+
+Original author: JDDev0
+Original project: https://github.com/JDDev0/EnergizedPower (commit 4121204)
+Original licence: MIT, reproduced in LICENSE
+
+Taken from the original: textures, block and item models, translations, recipes, tags, loot tables and ore generation,
+changed where Horizon's formats differ (tools/import_assets.py makes the changes). Its Java code was not read or used.
+
+Textures the original made from Minecraft's (ingots, nuggets, metal blocks, tin ore, raw tin, the alloy furnace, the coal
+engine's front, the flames and arrow on screens) are not included: tools/art.py draws this port's own in their place.
+
+The original author did not make this port and does not support it.
