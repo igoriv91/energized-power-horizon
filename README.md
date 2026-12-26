@@ -20,7 +20,7 @@ JDDev0 did not make this port and does not support it. See `NOTICE` and `LICENSE
 - B34, B35: no elite molds, no swapping of molds by Shift-click, and sawdust blocks don't burn as fuel.
 - B25: crafters, minecarts, book pages, the teleporter matrix, fertilizers, ingots, nuggets, metal blocks, tin ore, raw tin, dusts, rods, press molds, sawdust, the press mold maker,
   the sawmill's front, the alloy furnace, the coal engine's front and the flames and
-  arrow on screens were drawn anew, because the original's are made from Minecraft's textures.
+  arrow on screens, the hammers, the saw blade, the stone pebble, and some icons and windows of machines were drawn anew, because the original's are made from Minecraft's textures.
 - B23, B37, B41, B43, B45, B47, B50: numbers the original's documents don't give are estimates: elite carts, lightning,
   ultra high voltage, pump speed, lamps, turbo belts, experience storages, the elite auto crafter, and the price of a
   teleport or a change of weather or time. A sorter's "ignore NBT" button has no effect.
@@ -36,7 +36,7 @@ JDDev0 did not make this port and does not support it. See `NOTICE` and `LICENSE
 
 ## State
 
-0.3.0 has the whole mod but for the differences above. It was made with AI help (Claude) and tried in single player on
+0.3.1 has the whole mod but for the differences above. It was made with AI help (Claude) and tried in single player on
 Minecraft 26.4.1; not every machine was tried, and multiplayer was not. `PORT.md` lists what was checked and how. Please report
 problems in this repository's issues.
 

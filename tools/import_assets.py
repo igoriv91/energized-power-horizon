@@ -294,6 +294,25 @@ sheet = Image.open(sprites / "xp_storage.png").convert("RGBA")
 sheet.paste(art.xp_bar(False), (7, 49))
 sheet.save(sprites / "xp_storage.png")
 
+# Tools and windows that were parts of Minecraft's pictures.
+art.trimmed(Image.open(sprites / "machine_sprites.png").convert("RGBA")).save(sprites / "machine_sprites.png")
+sheet = Image.open(sprites / "filtration_plant.png").convert("RGBA")
+art.hatched(art.hatched(sheet, (62, 44)), (134, 44)).save(sprites / "filtration_plant.png")
+art.saw_blade().save(item_art / "saw_blade.png")
+for path in item_art.glob("*_hammer.png"):
+    art.hammer(Image.open(path).convert("RGBA")).save(path)
+art.regrip(Image.open(item_art / "cutter.png").convert("RGBA"), art.CUTTER_GRIP).save(item_art / "cutter.png")
+art.draw(art.PEBBLE, [(*shade, 255) for shade in art.GREY]).save(item_art / "stone_pebble.png")
+for side, text, shades in (("side", art.SOIL, art.EARTH), ("front", art.WAVES, art.WATER)):
+    path = block_art / f"plant_growth_chamber_{side}.png"
+    art.over(Image.open(path).convert("RGBA"), text, shades, (3, 10)).save(path)
+window = art.first(block_art / "powered_furnace_front.png").crop((1, 1, 15, 8))
+for name in ("front", "front_on"):
+    path = block_art / f"induction_smelter_{name}.png"
+    smelter = Image.open(path).convert("RGBA")
+    smelter.paste(window, (1, 1))
+    smelter.save(path)
+
 # Tags, of what is kept. A tag that is left empty is not there for recipes to ask for.
 tags = {}
 for path in (MADE / "data").glob("*/tags/*/**/*.json"):
@@ -520,6 +539,9 @@ for page in pages.values():
     book.append(entry)
 write(ROOT / "src/book.json", book)
 art.page(160, 204).save(sprites / "book_page.png")
+# The book copies these from the original.
+for name, icon in art.mode_icons().items():
+    icon.save(sprites / f"{name}.png")
 
 for part in ("worldgen/feature", "worldgen/placed_feature", "neoforge/biome_modifier"):
     for path in (MADE / f"data/{ID}/{part}").glob("*tin_ore.json"):

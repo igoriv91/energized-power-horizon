@@ -1,6 +1,6 @@
 id = "energizedpower"
 name = "Energized Power"
-version = "0.3.0"
+version = "0.3.1"
 description = "Generators, cables, transformers, machines, fluids, conveyor belts, auto crafters, teleporters and a guide book. A port of JDDev0's Energized Power."
 authors = ["JDDev0 (original mod)", "Igor (Horizon port)"]
 license = "MIT"

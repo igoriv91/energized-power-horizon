@@ -8,7 +8,8 @@ Taken from the original: textures, block and item models, translations, recipes,
 advancements, trades, structures, paintings and the text of the guide book,
 changed where Horizon's formats differ (tools/import_assets.py makes the changes). Its Java code was not read or used.
 
-Textures the original made from Minecraft's (crafters, minecarts, book pages, the teleporter matrix, fertilizers, ingots, nuggets, metal blocks, tin ore, raw tin, dusts, rods, press molds,
+Textures the original made from Minecraft's (crafters, hammers, the saw blade, the cutter's grip, the stone pebble, icons of the redstone and comparator modes, windows of
+the induction smelter and the plant growth chamber, pressed buttons, minecarts, book pages, the teleporter matrix, fertilizers, ingots, nuggets, metal blocks, tin ore, raw tin, dusts, rods, press molds,
 sawdust, the press mold maker, the sawmill's front, the alloy furnace, the coal engine's front, the flames and arrows on
 screens) are not included: tools/art.py draws this port's own in their place.
 
